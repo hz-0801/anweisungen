@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """brett.py – Kopierbrett: eine Seite mit allem, was der Lehrer aus dem Chat kopieren soll, je Eintrag ein Knopf.
 Aufruf: python3 brett.py eintraege.json index.html   (eintraege.json: Liste aus titel, wohin, link, text oder datei, erledigt; {heute} im Text = Wochentag und Datum beim Öffnen;
-Handy-Probe: Eintrag mit qr = Liste aus [Beschriftung, Adresse] – steht oben, offen, je Adresse ein QR-Code, kein Kopierknopf)"""
+Handy-Probe: Eintrag mit qr = [[Beschriftung, Adresse]] – steht oben, offen, genau ein großer QR-Code je Seite, kein Kopierknopf;
+zwei Codes nebeneinander kann die Handy-Kamera nicht auseinanderhalten, Lehrer 29.11.)"""
 import json, sys, html
 E = json.load(open(sys.argv[1], encoding='utf-8'))
 Q = [e for e in E if e.get('qr')]; E = [e for e in E if not e.get('qr')]
@@ -10,7 +11,7 @@ def qrsvg(u):
     b = io.BytesIO(); segno.make(u, error='m').save(b, kind='svg', scale=5, border=2, xmldecl=False, svgns=True); return b.getvalue().decode()
 qrteile = ''.join('<li class="qr"><div class="kopf"><span class="t">%s</span></div><div class="wohin">%s</div><div class="codes">%s</div></li>'
     % (html.escape(e['titel']), html.escape(e.get('wohin', 'Mit dem Handy scannen')),
-       ''.join('<figure>%s<figcaption><a href="%s">%s</a></figcaption></figure>' % (qrsvg(u), html.escape(u), html.escape(b)) for b, u in e['qr']))
+       '<figure>%s<figcaption><a href="%s">%s</a></figcaption></figure>' % (qrsvg(e['qr'][0][1]), html.escape(e['qr'][0][1]), html.escape(e['qr'][0][0])))
     for e in Q)
 for e in E:
     if e.get('datei'):
@@ -35,7 +36,7 @@ li.fertig{border-left-color:#9aa3ad;opacity:.6}.kopf{display:flex;justify-conten
 .wohin{color:#5d6875;font-size:13px}a{color:#1f5fa8}
 button{font:inherit;padding:6px 16px;border:1px solid #1f5fa8;background:#1f5fa8;color:#fff;border-radius:4px;cursor:pointer;white-space:nowrap}
 button.ok{background:#2c7a4b;border-color:#2c7a4b}details{margin-top:2px;font-size:13px;color:#5d6875}summary{list-style:none;display:flex;justify-content:space-between;gap:10px;cursor:pointer}summary::-webkit-details-marker{display:none}.z{white-space:nowrap}li{padding:8px 12px}
-li.qr{border-left-color:#2c7a4b}.codes{display:flex;flex-wrap:wrap;gap:18px;margin-top:6px}figure{margin:0;text-align:center}figure svg{display:block;width:170px;height:auto}figcaption{font-size:13px}
+li.qr{border-left-color:#2c7a4b}.codes{display:flex;flex-wrap:wrap;gap:18px;margin-top:6px}figure{margin:0;text-align:center}figure svg{display:block;width:260px;max-width:80vw;height:auto}figcaption{font-size:13px}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;border-radius:4px;padding:10px;max-height:300px;overflow:auto;color:#1c2530;font:12px/1.4 ui-monospace,Consolas,monospace}
 </style></head><body><main><h1>Zum Kopieren</h1><p class="s">%s · offen oben, Erledigtes grau</p><ul>%s%s</ul></main>
 <script>const T=%s;

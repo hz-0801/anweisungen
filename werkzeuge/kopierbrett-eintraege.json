@@ -1,15 +1,11 @@
 [
  {
   "titel": "Am Handy prüfen: Parabel – vom Graphen zur Gleichung (W116 e)",
-  "wohin": "Mit dem Handy scannen",
+  "wohin": "Mit dem Handy scannen; zu Stufe 2 oben „weiter“",
   "qr": [
    [
-    "von vorn",
+    "Parabel-App öffnen",
     "https://hz-0801.github.io/blattbau/r/parabel-gleichung/?v=w116e"
-   ],
-   [
-    "gleich Stufe 2",
-    "https://hz-0801.github.io/blattbau/r/parabel-gleichung/?v=w116e#2"
    ]
   ]
  },
@@ -18,7 +14,7 @@
   "wohin": "Claude → Projekt verbessereBlätter() → Anweisungen: alten Text ganz ersetzen",
   "datei": "../projekt-verbessereBlaetter.md",
   "ab": "Stand:",
-  "erledigt": false
+  "erledigt": true
  },
  {
   "titel": "Globale Anweisung 2026-11-24 (f)",
