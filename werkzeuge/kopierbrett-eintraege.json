@@ -1,11 +1,11 @@
 [
  {
-  "titel": "Am Handy prüfen: Parabel – vom Graphen zur Gleichung (W117 e)",
+  "titel": "Am Handy prüfen: Sekante wird Tangente (W114)",
   "wohin": "Mit dem Handy scannen",
   "qr": [
    [
-    "Parabel-App öffnen",
-    "https://hz-0801.github.io/blattbau/r/parabel-gleichung/?v=w117e"
+    "Sekante-App öffnen",
+    "https://hz-0801.github.io/blattbau/r/sekante/?v=w118"
    ]
   ]
  },
@@ -32,6 +32,7 @@
  {
   "titel": "Startwort Werkstatt 118",
   "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht schicken",
-  "text": "Werkstatt 118 · nach Übergabe W117 (Stichprobe Blockblätter W114 kommentieren) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an."
+  "text": "Werkstatt 118 · nach Übergabe W117 (Stichprobe Blockblätter W114 kommentieren) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an.",
+  "erledigt": true
  }
 ]
