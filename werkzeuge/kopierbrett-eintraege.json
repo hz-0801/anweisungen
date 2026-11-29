@@ -1,11 +1,11 @@
 [
  {
-  "titel": "Am Handy prüfen: Parabel – vom Graphen zur Gleichung (W116 g)",
+  "titel": "Am Handy prüfen: Parabel – vom Graphen zur Gleichung (W117 a)",
   "wohin": "Mit dem Handy scannen; zu Stufe 2 oben „weiter“",
   "qr": [
    [
     "Parabel-App öffnen",
-    "https://hz-0801.github.io/blattbau/r/parabel-gleichung/?v=w116g"
+    "https://hz-0801.github.io/blattbau/r/parabel-gleichung/?v=w117a"
    ]
   ]
  },
@@ -32,6 +32,7 @@
  {
   "titel": "Startwort Werkstatt 117",
   "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht schicken",
-  "text": "Werkstatt 117 · nach Übergabe W116 (Urteil Parabel-App am Handy, dann Stufe 3–4) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an."
+  "text": "Werkstatt 117 · nach Übergabe W116 (Urteil Parabel-App am Handy, dann Stufe 3–4) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an.",
+  "erledigt": true
  }
 ]
