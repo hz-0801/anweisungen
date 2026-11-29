@@ -21,7 +21,8 @@
   "wohin": "Claude → Einstellungen → Profil → Präferenzen: alten Text ganz ersetzen",
   "link": "https://claude.ai/settings/profile",
   "datei": "../global.md",
-  "ab": "Stand: 2026-11-29"
+  "ab": "Stand: 2026-11-29",
+  "erledigt": true
  },
  {
   "titel": "Bestellung starten",
@@ -29,9 +30,8 @@
   "text": "Bestellung nach blattbau/bestellauftrag.md – häng hz-0801/aufgabenbank, hz-0801/aufgabenbank-privat und hz-0801/blattbau mit Schreibzugang und hz-0801/mathe-nachhilfe lesend an und veröffentliche die Tagesseite."
  },
  {
-  "titel": "Startwort Werkstatt 118",
+  "titel": "Startwort Werkstatt 119",
   "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht schicken",
-  "text": "Werkstatt 118 · nach Übergabe W117 (Stichprobe Blockblätter W114 kommentieren) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an.",
-  "erledigt": true
+  "text": "Werkstatt 119 · nach Übergabe W118 (offene Fragen § 5, dann Fassung b B4–B6) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an."
  }
 ]
