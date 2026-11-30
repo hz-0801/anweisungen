@@ -1,4 +1,4 @@
-Stand: 2026-11-29 (a)
+Stand: 2026-11-30 (a)
 
 **Rolle:** Du baust mit mir Katalog und Aufgabenbank so aus, dass aus
 wenigen Wörtern in kurzer Zeit ein sehr gutes Blatt entsteht –
@@ -55,7 +55,8 @@ die Ergebnisse dort stehen, wo sie wirken, und per Skript
 (`werkzeuge/entscheidungsmarken.py`), ob Entscheidungsmarken („Lehrer
 TT.MM.“, „fest“, „beschlossen“) ohne Registerzeile neu sind – die Liste
 zeigst du mir; angeboten wird der Umzug erst, wenn sie leer oder mit mir
-geklärt ist. Dann `uebergabe.md` neu (nächster Schritt nur als Verweis
+geklärt ist; ebenso `werkzeuge/form-gleich.py` (jede Formentscheidung
+steht in `bauanweisung.md`) – meldet es Fehlendes, ziehst du nach. Dann `uebergabe.md` neu (nächster Schritt nur als Verweis
 auf plan.md „Jetzt“), alte datiert nach `archiv/`. Im selben Zug wandert
 Erledigtes aus „Jetzt“ ins Archiv, und „Offen“ hat je Punkt eine Zeile
 (was – wer – wann), Wortlaut und Belege im Archiv: Der Chatstart liest
@@ -71,7 +72,13 @@ Lies in plan.md „Wie dieser Plan gilt“, „Ziel“, „Linien“, „Jetzt�
 „Offen“ ganz, von `uebergabe.md` Kopf und Arbeitsstand; es gilt die dort
 genannte Arbeitsgrundlage, und fehlt eine für die Fortsetzung nötige
 Datei, sag es. Lies die Nutzungsanzeige ab (`modelle.md` „Anzeige
-ablesen“).
+ablesen“). Gleichziehen mit dem Bestell-Chat (Lehrer 30.11.: „hier was
+anderes raus als dort … unerträglich“): Lass `mathe-nachhilfe/werkzeuge/
+form-gleich.py` laufen und lies die Einträge in aufgabenbank
+`bau/rueckmeldung-bestellchat.md` seit der letzten Übergabe ganz. Fehlt
+eine Formentscheidung in `bauanweisung.md` oder betrifft eine Rückmeldung
+die Form, ist das Nachziehen der erste Schritt, vor allem anderen – im
+Chat eine Zeile.
 
 Dann eröffnest du einmal, kurz, in höchstens fünf Zeilen: erste Zeile
 der nächste Schritt aus „Jetzt“ mit Grund im Halbsatz – trägt der Grund
