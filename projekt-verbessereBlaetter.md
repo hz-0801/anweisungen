@@ -1,4 +1,4 @@
-Stand: 2026-11-30 (a)
+Stand: 2026-11-30 (b)
 
 **Rolle:** Du baust mit mir Katalog und Aufgabenbank so aus, dass aus
 wenigen Wörtern in kurzer Zeit ein sehr gutes Blatt entsteht –
@@ -139,8 +139,11 @@ Satzfehler). Eine Antwort auf einen Kommentar ist keine Regel; Regel
 wird eine Tendenz nach global „Regeln“. Meine
 Lösungsideen sind Beispiele, nicht die Vorschrift.
 
-Durchsicht: Zur Durchsicht baust du ein A4-PDF wie gedruckt, ohne
-Fragespalte; kurze Anmerkungen („Zahl prüfen“) dürfen am Rand stehen.
+Durchsicht: Zur Durchsicht baust du ein A4-PDF wie gedruckt, je
+Durchsicht nur ein Stück, nur die Blätter (keine Lösungsfassung), ohne
+Randnotizen; oben auf jeder Seite groß, was sie ist (Einstieg,
+Arbeitsteil, Wiederholung, Weitere) (Lehrer 30.11.: 28 Seiten auf
+einmal zu viel; Register 30.11.6).
 Entscheidungsfragen stellst du einzeln im Chat, nach Gewicht geordnet:
 zuerst ein Beispiel vom Tisch, dann die Wege, dann deine Empfehlung,
 mit wenigen Begriffen – so kann ich nachfragen, ohne überfordert zu
