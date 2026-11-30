@@ -1,5 +1,11 @@
 [
  {
+  "titel": "Projektanweisung verbessereBlätter() 2026-11-30 (a)",
+  "wohin": "Claude → Projekt verbessereBlätter() → Anweisungen: alten Text ganz ersetzen",
+  "datei": "../projekt-verbessereBlaetter.md",
+  "ab": "Stand:"
+ },
+ {
   "titel": "Am Handy prüfen: Parabel – vom Graphen zur Gleichung (W119)",
   "wohin": "Mit dem Handy scannen",
   "qr": [
@@ -18,13 +24,6 @@
     "https://hz-0801.github.io/blattbau/r/sekante/?v=w118"
    ]
   ]
- },
- {
-  "titel": "Projektanweisung verbessereBlätter() 2026-11-29 (a)",
-  "wohin": "Claude → Projekt verbessereBlätter() → Anweisungen: alten Text ganz ersetzen",
-  "datei": "../projekt-verbessereBlaetter.md",
-  "ab": "Stand:",
-  "erledigt": true
  },
  {
   "titel": "Globale Anweisung 2026-11-29 (b)",
