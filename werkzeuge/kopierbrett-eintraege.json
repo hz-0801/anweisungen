@@ -1,5 +1,10 @@
 [
  {
+  "titel": "Startwort Werkstatt 120",
+  "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht",
+  "text": "Werkstatt 120 · nach Übergabe W119 (Runde Testblätter Nr. 11, 8/9, 13 starten, fertig bis 15:30) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an."
+ },
+ {
   "titel": "Projektanweisung verbessereBlätter() 2026-11-30 (a)",
   "wohin": "Claude → Projekt verbessereBlätter() → Anweisungen: alten Text ganz ersetzen",
   "datei": "../projekt-verbessereBlaetter.md",
@@ -37,10 +42,5 @@
   "titel": "Bestellung starten",
   "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht schicken (keine Anweisung!)",
   "text": "Bestellung nach blattbau/bestellauftrag.md – häng hz-0801/aufgabenbank, hz-0801/aufgabenbank-privat und hz-0801/blattbau mit Schreibzugang und hz-0801/mathe-nachhilfe lesend an und veröffentliche die Tagesseite."
- },
- {
-  "titel": "Startwort Werkstatt 119",
-  "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht schicken",
-  "text": "Werkstatt 119 · nach Übergabe W118 (offene Fragen § 5, dann Fassung b B4–B6) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an."
  }
 ]
