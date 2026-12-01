@@ -313,3 +313,7 @@ zur Zeit“).
 
 Skript: mathe-nachhilfe `werkzeuge/umzug_rechnung.py` – liest die Zahlen der Auswertung (Cache lesen, Anfragen), nimmt N
 als Eingabe und gibt „umziehen ja/nein“ mit der Rechnung in einer Zeile aus. Bis es steht, rechnet der Chat von Hand.
+- Werkstatt 125 (01.12., seit der automatischen Zusammenfassung ≈ 22:51 bis 23:32, Chat Fable maximal, Führen einer Buchrunde mit
+  30 Arbeitern): 48 Anfragen, 12,1 Mio Cache lesen, 0,21 Mio Cache schreiben, 0,06 Mio Ausgabe → ≈ 1,9 Mio gewichtet; Verlauf im
+  Mittel 252 000 je Anfrage, Anweisungen und Werkzeugliste tragen 62 % (Sockel ≈ 156 000 – bestätigt W123). Rund 35 Anfragen
+  dienten nur dem Empfang von Meldungen der Hintergrund-Arbeiter: Arbeiter im Vordergrund in einem Block starten.
