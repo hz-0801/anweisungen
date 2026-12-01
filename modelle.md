@@ -277,6 +277,14 @@ Messwerte:
   360 000 je Anfrage, am Ende ≈ 480 000 – das halbe Fenster von 1 Mio ist erreicht; Anweisungen und Werkzeugliste tragen 44 %.
   Mit S ≈ 230 000 und U ≈ 1,1 Mio lohnt der Umzug ab N ≈ 44 Anfragen; rund 15 Anfragen je Antwort in diesem Gespräch.
   Umzug angeboten am Phasenende (Register 01.12.4). Fehler dabei: Die Zusammenfassung um 12:25 kam vor einem Angebot.
+- Werkstatt 124 (01.12., Chat Fable maximal; Chatstart, zwei Suchaufträge über Repos, Drive und frühere Chats, eine Regelseite
+  gebaut, Lieferliste nachgezogen; bis zum Angebot): 66 Anfragen, 27,90 Mio Cache lesen, 0,87 Mio Cache schreiben, 0,18 Mio
+  Ausgabe → ≈ 5,4 Mio gewichtet; Verlauf im Mittel 423 000 je Anfrage, am Ende nach der Formel ≈ 615 000 – über dem halben
+  Fenster; Anweisungen und Werkzeugliste tragen 47 %. Beim Weiterarbeiten nach vier Stunden Pause waren ältere
+  Werkzeugergebnisse schon aus dem Verlauf genommen (Platzhalter) – wie eine Zusammenfassung vor dem Angebot. Ursache der
+  Länge: Suchen über frühere Chats (Liste der letzten Chats, Volltextsuche) liefern je Aufruf sehr lange Auszüge. Lehre: dort
+  eng fragen (wenige Treffer, in einem Chat suchen statt Listen holen) oder die Suche als eigenen kurzen Chat führen.
+  Umzug angeboten am Phasenende vor dem Gespräch zur Auswahl: 0,1 × (615 000 − 230 000) × 30 = 1,16 Mio > 1,10 Mio.
 - Halbes Kontextfenster (Qualitätsgrenze): noch nicht gemessen. Einmal messen – Fenster des Chat-Modells und Belegung laut
   Auswertung –, den Wert in Token hier eintragen. Bis dahin gilt: umziehen, bevor die erste automatische Zusammenfassung
   eintritt.
