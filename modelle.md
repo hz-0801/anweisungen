@@ -285,6 +285,14 @@ Messwerte:
   Länge: Suchen über frühere Chats (Liste der letzten Chats, Volltextsuche) liefern je Aufruf sehr lange Auszüge. Lehre: dort
   eng fragen (wenige Treffer, in einem Chat suchen statt Listen holen) oder die Suche als eigenen kurzen Chat führen.
   Umzug angeboten am Phasenende vor dem Gespräch zur Auswahl: 0,1 × (615 000 − 230 000) × 30 = 1,16 Mio > 1,10 Mio.
+- Werkstatt 126 (01.12., Chat Fable maximal; Chatstart, fünf Nachrichten des Lehrers mitten im Lauf, zwei Agenten geführt,
+  Veröffentlichen einer Seite mit 294 Dateien, Ablage auf dem Rechner, Websuche; 22:39–23:19): 56 Anfragen, 20,64 Mio Cache
+  lesen, 0,46 Mio Cache schreiben, 0,17 Mio Ausgabe → ≈ 3,85 Mio gewichtet (≈ 0,07 Mio je Anfrage); Verlauf im Mittel 369 000
+  je Anfrage, am Ende nach der Formel ≈ 510 000 – halbes Fenster nach 40 Minuten; Anweisungen und Werkzeugliste tragen 46 %.
+  Anzeige 22:44 → 23:17: Woche + 6 P, Fable + 4 P (darin der Chat W125 mit seiner Buchrunde) → rund 1 Mio gewichtet je
+  Fable-Punkt, rund 6–7 P je Stunde Chat dieser Art. Lehre: Der Chatanteil einer Runde war mit 0,5 P angesetzt und lag bei
+  3–4 P; Hebel sind die Zahl der Anfragen (Befehle bündeln, Mechanik an Agenten) und die Länge des Verlaufs, der Aufwand
+  wirkt höchstens auf die Ausgabe (23 %). Umzug angeboten: 0,1 × (510 000 − 230 000) × 40 = 1,12 Mio > 1,10 Mio.
 - Halbes Kontextfenster (Qualitätsgrenze): noch nicht gemessen. Einmal messen – Fenster des Chat-Modells und Belegung laut
   Auswertung –, den Wert in Token hier eintragen. Bis dahin gilt: umziehen, bevor die erste automatische Zusammenfassung
   eintritt.
