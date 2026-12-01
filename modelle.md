@@ -260,6 +260,9 @@ Messwerte:
 - Werkstatt 39 (14.11.): 89 Anfragen, 3,6 Mio gewichtet, K ≈ 240 000 im Mittel. K am Ende ≈ 2 × 240 000 − 80 000 = 400 000 →
   32 000 gewichtet Ersparnis je Anfrage, der Umzug hätte sich nach ≈ 11 Anfragen bezahlt gemacht (Register 14.11.22: ≈ 10).
   Ausgabe und Cache-Schreiben fallen im frischen Chat genauso an; die Formel zählt deshalb nur das Cache-Lesen.
+- Werkstatt 122 (01.12., Chat Fable maximal, Chatstart und Werkzeugarbeit): 111 Anfragen, 48,7 Mio Cache lesen, 0,51 Mio Cache
+  schreiben, 0,16 Mio Ausgabe → 6,70 Mio gewichtet; Verlauf im Mittel 439 000 je Anfrage, am Ende ≈ 520 000. S = 80 000 und
+  U = 350 000 sind hier zu klein (Anweisungen und Werkzeugliste allein tragen rund die Hälfte) – beim nächsten Chatstart neu belegen.
 - Halbes Kontextfenster (Qualitätsgrenze): noch nicht gemessen. Einmal messen – Fenster des Chat-Modells und Belegung laut
   Auswertung –, den Wert in Token hier eintragen. Bis dahin gilt: umziehen, bevor die erste automatische Zusammenfassung
   eintritt.
