@@ -184,6 +184,8 @@ Mittel mit zwei Zurücksetzungen (Lehrer 09.11. „Go“, mathe-nachhilfe plan.m
 
 Nachtrag 13.11.2026 (Eichung P2 und Nachtrunde): Fable Mittel blind gleich gut oder besser als Opus hoch, kostet aber ohne Zurücksetzung je Paket ≈ 3,5-mal so viele Wochenpunkte. Lehrer 13.11.: bis Reset 16.11. Opus für Chat und Läufe, Fable nur in Wochen mit Zurücksetzung bis zur Grenze (mathe-nachhilfe plan.md Register 13.11.4). Leiter § 3 unverändert.
 
+Neubewertung 01.12.2026 (Monatswechsel, § 5 Schritt 1): Modellübersicht gelesen (platform.claude.com/docs/en/models-overview, 01.12.): Fable 5.2 8/40 $, Opus 5.5 4/20 $, Sonnet 5.5 2/10 $, Haiku 5.5 ab 0,10/0,50 $, Kontextfenster je 1 Mio Token. Kein neues Modell seit 09.11.; Empfehlung unverändert (mit Opus beginnen; Fable, wenn Opus auf höherem Aufwand nicht reicht). Leiter § 3 unverändert, kein Vergleichslauf. Limits (support.claude.com) nicht neu gelesen.
+
 ## 7 Ausführung
 
 - Claude setzt Modell und Aufwand jedes Unteragenten selbst beim Start
@@ -273,6 +275,7 @@ Messwerte:
 - Halbes Kontextfenster (Qualitätsgrenze): noch nicht gemessen. Einmal messen – Fenster des Chat-Modells und Belegung laut
   Auswertung –, den Wert in Token hier eintragen. Bis dahin gilt: umziehen, bevor die erste automatische Zusammenfassung
   eintritt.
+  Anhalt 01.12.2026: Die Modellübersicht nennt 1 Mio Token Kontextfenster – halbes Fenster also 500 000; für die App nicht eigens belegt.
 
 „Schluss für heute“ (mathe-nachhilfe plan.md Register 22.11.8): Sagt der Lehrer im Werkstatt-Chat „Schluss für heute“ oder
 endet ein Arbeitstag, rechnest du mit dem Neustart nach der Pause. Danach ist der Cache abgelaufen; die erste Anfrage schreibt
