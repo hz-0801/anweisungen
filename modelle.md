@@ -272,6 +272,11 @@ Messwerte:
   U ≈ 1,0–1,2 Mio gewichtet für einen Chatstart dieser Art. Mit diesen Werten lohnt der Umzug rechnerisch erst ab
   N ≈ U ÷ (0,1 × (K − S)) – bei K = 450 000 ab rund 50 Anfragen; die Qualitätsgrenze (halbes Fenster) greift vorher. Die
   Annahmen S = 80 000 und U = 350 000 oben passen für diese Umgebung nicht; geändert werden sie nur mit Ja des Lehrers.
+- Werkstatt 123, zweite Messung (01.12. ≈ 14:30, seit der automatischen Zusammenfassung ≈ 12:25; Gespräch mit Nachlesen, Websuche,
+  Seitenbau): 93 Anfragen, 33,45 Mio Cache lesen, 0,74 Mio Cache schreiben, 0,24 Mio Ausgabe → ≈ 6,0 Mio gewichtet; Verlauf im Mittel
+  360 000 je Anfrage, am Ende ≈ 480 000 – das halbe Fenster von 1 Mio ist erreicht; Anweisungen und Werkzeugliste tragen 44 %.
+  Mit S ≈ 230 000 und U ≈ 1,1 Mio lohnt der Umzug ab N ≈ 44 Anfragen; rund 15 Anfragen je Antwort in diesem Gespräch.
+  Umzug angeboten am Phasenende (Register 01.12.4). Fehler dabei: Die Zusammenfassung um 12:25 kam vor einem Angebot.
 - Halbes Kontextfenster (Qualitätsgrenze): noch nicht gemessen. Einmal messen – Fenster des Chat-Modells und Belegung laut
   Auswertung –, den Wert in Token hier eintragen. Bis dahin gilt: umziehen, bevor die erste automatische Zusammenfassung
   eintritt.
