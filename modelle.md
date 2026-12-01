@@ -263,6 +263,13 @@ Messwerte:
 - Werkstatt 122 (01.12., Chat Fable maximal, Chatstart und Werkzeugarbeit): 111 Anfragen, 48,7 Mio Cache lesen, 0,51 Mio Cache
   schreiben, 0,16 Mio Ausgabe → 6,70 Mio gewichtet; Verlauf im Mittel 439 000 je Anfrage, am Ende ≈ 520 000. S = 80 000 und
   U = 350 000 sind hier zu klein (Anweisungen und Werkzeugliste allein tragen rund die Hälfte) – beim nächsten Chatstart neu belegen.
+- Werkstatt 123 (01.12., Chat Fable maximal, Chatstart mit Nachlesen für vier Fragen des Lehrers, bis zur ersten Antwort): 39 Anfragen,
+  10,25 Mio Cache lesen, 0,29 Mio Cache schreiben, 0,05 Mio Ausgabe → 1,87 Mio gewichtet; Verlauf im Mittel 263 000 je Anfrage.
+  Anweisungen und Werkzeugliste tragen 49 % → Sockel ≈ 157 000 Token je Anfrage (0,924 Mio = Sockel × (39 × 0,1 + 2)). Belegt
+  damit: S ≈ 160 000 aus dem Sockel allein, nach dem Chatstart mit plan.md und Übergabe ≈ 230 000 (geschätzt aus dem Mittel);
+  U ≈ 1,0–1,2 Mio gewichtet für einen Chatstart dieser Art. Mit diesen Werten lohnt der Umzug rechnerisch erst ab
+  N ≈ U ÷ (0,1 × (K − S)) – bei K = 450 000 ab rund 50 Anfragen; die Qualitätsgrenze (halbes Fenster) greift vorher. Die
+  Annahmen S = 80 000 und U = 350 000 oben passen für diese Umgebung nicht; geändert werden sie nur mit Ja des Lehrers.
 - Halbes Kontextfenster (Qualitätsgrenze): noch nicht gemessen. Einmal messen – Fenster des Chat-Modells und Belegung laut
   Auswertung –, den Wert in Token hier eintragen. Bis dahin gilt: umziehen, bevor die erste automatische Zusammenfassung
   eintritt.
