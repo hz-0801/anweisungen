@@ -1,14 +1,15 @@
 [
  {
-  "titel": "Startwort Werkstatt 121",
-  "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht",
-  "text": "Werkstatt 121 · nach Übergabe W120 (Algorithmus eintragen, Synthese Darstellung, Musterverzeichnis, Übersicht als Form) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an."
+  "titel": "Startwort Werkstatt 122",
+  "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat, Modell Fable, Aufwand maximal: als erste Nachricht",
+  "text": "Werkstatt 122 · nach Übergabe W121 (Weg Register 01.12.1: Schritt 0 nachziehen, dann Schritt 1 Form des Blocks; zuerst stand-plan § 1 und § 7 lesen) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an.\n"
  },
  {
   "titel": "Projektanweisung verbessereBlätter() 2026-11-30 (b)",
   "wohin": "Claude → Projekt verbessereBlätter() → Anweisungen: alten Text ganz ersetzen",
   "datei": "../projekt-verbessereBlaetter.md",
-  "ab": "Stand:"
+  "ab": "Stand:",
+  "erledigt": true
  },
  {
   "titel": "Am Handy prüfen: Parabel – vom Graphen zur Gleichung (W119)",
