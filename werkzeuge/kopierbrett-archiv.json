@@ -1,0 +1,30 @@
+[
+ {
+  "titel": "Startwort Werkstatt 123",
+  "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat, Modell Fable, Aufwand maximal: als erste Nachricht",
+  "text": "Werkstatt 123 · nach Übergabe W122 (Weg Register 01.12.1, Schritt 1: Auftrag und Schätzung für „Rechtwinkliges Dreieck von Anfang bis Ende“ als Lesefassung vorlegen, auf mein Go bauen; meine Kommentare und deine Antworten stehen in befunde-M10 #568–595) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an.",
+  "herausgenommen": "2026-12-02 W129 (Lehrer #883: spielt jetzt keine Rolle)"
+ },
+ {
+  "titel": "Am Handy prüfen: Parabel – vom Graphen zur Gleichung (W119)",
+  "wohin": "Mit dem Handy scannen",
+  "qr": [
+   [
+    "Parabel-App öffnen",
+    "https://hz-0801.github.io/blattbau/r/parabel-gleichung/?v=w119"
+   ]
+  ],
+  "herausgenommen": "2026-12-02 W129 (Lehrer #883: spielt jetzt keine Rolle)"
+ },
+ {
+  "titel": "Am Handy prüfen: Sekante wird Tangente (W114)",
+  "wohin": "Mit dem Handy scannen",
+  "qr": [
+   [
+    "Sekante-App öffnen",
+    "https://hz-0801.github.io/blattbau/r/sekante/?v=w118"
+   ]
+  ],
+  "herausgenommen": "2026-12-02 W129 (Lehrer #883: spielt jetzt keine Rolle)"
+ }
+]
