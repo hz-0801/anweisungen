@@ -293,6 +293,15 @@ Messwerte:
   Fable-Punkt, rund 6–7 P je Stunde Chat dieser Art. Lehre: Der Chatanteil einer Runde war mit 0,5 P angesetzt und lag bei
   3–4 P; Hebel sind die Zahl der Anfragen (Befehle bündeln, Mechanik an Agenten) und die Länge des Verlaufs, der Aufwand
   wirkt höchstens auf die Ausgabe (23 %). Umzug angeboten: 0,1 × (510 000 − 230 000) × 40 = 1,12 Mio > 1,10 Mio.
+- Werkstatt 129 (02.12., Chat Fable maximal; Chatstart mit sechs Klonen, Einrichten der Adresse im Browser der App, neun
+  Zwischenfragen des Lehrers, zwei Agenten gestartet, Regeln in global.md; 12:43–13:53): 153 Anfragen, 70,57 Mio Cache lesen,
+  0,60 Mio Cache schreiben, 0,24 Mio Ausgabe → ≈ 9,5 Mio gewichtet (≈ 0,06 Mio je Anfrage); Verlauf im Mittel 461 000 je
+  Anfrage, am Ende nach der Formel ≈ 690 000 (mit S = 230 000) – über dem halben Fenster nach 70 Minuten; Anweisungen und
+  Werkzeugliste tragen 53 %, Rechner und Browser der App 15 % (95 Aufrufe), Befehle und Dateien 18 %, das Gespräch 4 %.
+  Anzeige 12:28 → 13:29: Woche + 4 P, Fable + 7. Rechnung: 0,1 × (690 000 − 230 000) × 40 = 1,84 Mio > 1,10 Mio – der Umzug
+  lohnt nach der Formel; verschoben auf das Ende der Runde, weil zwei Agenten in diesen Chat melden und der Lehrer zum
+  Unterricht geht. Lehre: Klicken im Browser kostet je Schritt eine Anfrage mit dem ganzen Verlauf – Schritte bündeln und
+  nicht im Sekundentakt nachsehen, ob der Lehrer fertig ist (hier rund 25 Nachseh-Anfragen).
 - Halbes Kontextfenster (Qualitätsgrenze): noch nicht gemessen. Einmal messen – Fenster des Chat-Modells und Belegung laut
   Auswertung –, den Wert in Token hier eintragen. Bis dahin gilt: umziehen, bevor die erste automatische Zusammenfassung
   eintritt.
