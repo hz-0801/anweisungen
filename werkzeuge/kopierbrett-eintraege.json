@@ -1,5 +1,12 @@
 [
  {
+  "titel": "Globale Anweisung 2026-12-02 (a)",
+  "wohin": "Claude → Einstellungen → Profil → Präferenzen: alten Text ganz ersetzen",
+  "link": "https://claude.ai/settings/profile",
+  "datei": "../global.md",
+  "ab": "Stand: 2026-12-02"
+ },
+ {
   "titel": "Startwort Werkstatt 123",
   "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat, Modell Fable, Aufwand maximal: als erste Nachricht",
   "text": "Werkstatt 123 · nach Übergabe W122 (Weg Register 01.12.1, Schritt 1: Auftrag und Schätzung für „Rechtwinkliges Dreieck von Anfang bis Ende“ als Lesefassung vorlegen, auf mein Go bauen; meine Kommentare und deine Antworten stehen in befunde-M10 #568–595) – weiter, häng mathe-nachhilfe, aufgabenbank, aufgabenbank-privat, blattbau und anweisungen mit Schreibzugang an."
@@ -30,14 +37,6 @@
     "https://hz-0801.github.io/blattbau/r/sekante/?v=w118"
    ]
   ]
- },
- {
-  "titel": "Globale Anweisung 2026-11-29 (b)",
-  "wohin": "Claude → Einstellungen → Profil → Präferenzen: alten Text ganz ersetzen",
-  "link": "https://claude.ai/settings/profile",
-  "datei": "../global.md",
-  "ab": "Stand: 2026-11-29",
-  "erledigt": true
  },
  {
   "titel": "Bestellung starten",
