@@ -45,6 +45,7 @@ ist teurer als ein teurer, der sitzt.
     Bleibt es dabei: letzte volle Abo-Woche Mo 23.11. 17:00 – Mo 30.11. 17:00; die Woche ab 30.11. ist nur bis 05.12. Ultra. Die
     wöchentliche Zurücksetzung spätestens in der Woche ab 30.11. vor dem 05.12. ziehen. Danach sind beide
     Zurücksetzungen wertlos.
+  - Hochstufen mitten im Abrechnungszeitraum geht jederzeit und wirkt sofort; der Zeitraum beginnt am Tag des Wechsels neu, berechnet wird ein voller Monat des neuen Abos abzüglich des ungenutzten Rests des alten (support.claude.com Artikel 11049752, 16607638; gelesen 04.12.2026 W145).
   - Wann gezogen wird, steht im Register: 13.11.4 (Fable zur Wochenmitte bei vollem Fable-Balken vor einem großen Lauf;
     die wöchentliche bei fast vollem Wochenbalken, spätestens in der letzten vollen Abo-Woche) und 14.11.18 (kurz vor dem
     Reset nie – was fehlt, wird zurückgestellt; am Wochenende gezogen verfällt das meiste am Montag).
