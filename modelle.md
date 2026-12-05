@@ -80,6 +80,8 @@ ist teurer als ein teurer, der sitzt.
   zerdenken. Zahlen je Stufe veröffentlicht Anthropic nicht
   (platform.claude.com, effort).
 
+**Beta-Projekte mit Koordinator (gesehen 05.12.2026, W147, in den Projekteinstellungen):** Vorgabe Koordinator Opus 5.5, Threads Opus 5.5 · Mittel; Anlegen eines Projekts ≈ 0,08 Mio (Begrüßung, fast nur Cache-Lesen); Projektanweisungen bis 16.000 Zeichen; Repos hängen am Projekt, auch private, jeder Thread klont sie – kein Startwort; ein Thread pusht direkt nach main (blattbau 74b3611, fünf Minuten nach der Bestellung); hochgeladene Dateien liegen in Threads unter `/mnt/project-files`; Nutzung je Thread unter Projekteinstellungen > Nutzung. Offen: ob Threads TeX erst einrichten müssen (in der Chat-Sitzung war es vorhanden; der erste Thread bekam einen Hinweis zum Einrichten mit) und ob Projekt-Threads die Wochenanzeige bewegen – die Nutzungsabfrage zeigt seit dem ersten Thread einen Tagesrahmen „harbor_lantern“ (100 $, Reset nach 24 h).
+
 ## 3 Regel: Leiter
 
 Das günstigste Modell auf der niedrigsten Stufe, das die Qualität

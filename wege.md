@@ -310,3 +310,11 @@ der Prompt zwischen zwei Versionen nur in Abschnitt 3–6 ändert.
    Beschlüsse werden nie als Zuruf gegen einen Prompt getestet,
    der das Gegenteil sagt.
 
+## Beta-Projekt im eingebauten Browser anlegen (W147, 05.12.2026)
+
+- Liste und Dialog: claude.ai/code/projects/browse → „Neues Projekt“: Name, Ziel, Kontext. Das Menü „Kontext hinzufügen“ öffnet nicht verlässlich; Eintrag „Repository hinzufügen“ per Skript fokussieren, dann Enter; Repo suchen, Pfeil ab, Enter, Escape. Vor jedem Tippen per Skript prüfen, wo der Fokus steht.
+- Datei ohne Dateidialog: dem Feld `input[type=file]` im Dialog per Skript eine `File` über `DataTransfer` geben und `change` auslösen (Probe: wissen.md, 9,3 kB).
+- Einstellungen: Knopf „Optionen anzeigen“ im Projektkopf, Eintrag „Einstellungen“ fokussieren, Enter. Reiter: Allgemein (Modelle für Koordinator und Threads), Gedächtnis (Projektanweisungen; „Änderungen speichern“), Umgebung (Repos, Cloud-Umgebung), Nutzung (Token je Thread), Erweiterte (Pause, Debug-Zugriff für ein anderes Projekt).
+- Der Koordinator trägt Projektanweisungen auch selbst ein, wenn man es ihm schreibt; den Wortlaut danach in den Einstellungen prüfen.
+- Ein neues Projekt beginnt manchmal von selbst, das Repo zu erkunden: „Stopp“ drücken oder im ersten Satz abbestellen.
+- Im Hintergrund-Tab stimmen Bildschirmfotos nicht; den Zustand per Skript lesen. Fällt der Rechner aus der Verbindung, sind die Browser-Werkzeuge weg – den Stand vorher in Dateien sichern.

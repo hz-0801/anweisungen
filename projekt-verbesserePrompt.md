@@ -7,8 +7,9 @@ Text des Prompts. Es gilt Holgers globale Anweisung; hier steht nur, was dieses 
 ## Womit
 - Prompt: `bestellprompt.md` im öffentlichen Repo `hz-0801/blattbau`. Entwürfe liegen daneben als
   `prompt/entwurf-<kurz>.md`; in `bestellprompt.md` kommt nur, was Holger freigibt.
-- Wissen: die Datei „wissen.md“ dieses Projekts – Holgers Richtung, der Kern der Analyse „Was gute Blätter gut macht“,
-  Lehren aus der Geschichte, Offenes. Vor jeder Änderung am Prompt ganz lesen.
+- Wissen: die Datei „wissen.md“ dieses Projekts (hochgeladen; in Threads unter `/mnt/project-files`) – Holgers Richtung,
+  der Kern der Analyse „Was gute Blätter gut macht“, Lehren aus der Geschichte, Offenes. Vor jeder Änderung am Prompt
+  ganz lesen.
 - Probebestellungen und Ergebnisliste: `blattbau/prompt/probebestellungen.md`.
 - Form der Blätter: `blattbau/bauanweisung.md`, Felder: `blattbau/blockblatt-feldform.md`, Setzer:
   `blattbau/werkzeuge/`. Die Form wird hier gelesen, nie geändert; Formwünsche gehen als eine Zeile an Holger.
