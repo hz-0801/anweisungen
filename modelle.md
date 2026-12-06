@@ -1,6 +1,6 @@
 # Modelle, Aufwand und Wochenkontingent
 
-Stand 2026-11-22 (c) (Lehrer 12.10.: Weg B; 14.11.: Ausnahme Anweisungen in § 3, § 7 Aufwand der Agenten setzt Claude;
+Stand 2026-12-06 (a) (06.12.: § 8 Pro-Fenster gemessen; Lehrer 12.10.: Weg B; 14.11.: Ausnahme Anweisungen in § 3, § 7 Aufwand der Agenten setzt Claude;
 § 2 Zurücksetzungen, § 8 Anzeige ablesen, § 9 Umzug rechnen). Gilt für alle Projekte. Lesen bei jeder Runde mit Agenten,
 bei jedem neuen Modell und einmal im Monat (Neubewertung, § 5). § 2 „Zurücksetzungen“, § 8 und § 9 sind Nachschlagestoff:
 einzeln lesen, wenn global.md „Kontingent“ oder „Kontextdisziplin“ dorthin verweist.
@@ -238,8 +238,14 @@ Wochenrechnung, in Anteilen der Woche (1 Punkt = 1 %):
   durch die Messung.
 - Ergebnis = frei − Bedarf − Rücklage. Über 0: verfällt – Vorschlag aus dem Endspurt. Unter 0: fehlt – zurückstellen
   (§ 2 „Zurücksetzungen“).
-- Grenzen je Tag oder Stunde: Ultra hat keine Tagesgrenze (global.md bis Stand (f)). Nach einem Abo-Wechsel neu prüfen
-  und hier eintragen.
+- Grenzen je Tag oder Stunde: Ultra hatte keine. Pro (ab 05.12.2026) hat das 5-Stunden-Fenster („Aktuelle Sitzung“ in der
+  Anzeige). Messung 06.12. (Woche begann So; Anzeige 14:32–15:36 MEZ, Sitzung/Woche 18/17 → 63/23):
+  - 1 % Sitzung ≈ 0,14 Wochenpunkte (0,13–0,16) → volles Fenster ≈ 14 Wochenpunkte → Woche ≈ 7 volle Fenster.
+  - Nicht 168 h ÷ 5 h = 33,6 Fenster: Die Woche ist nicht die Summe der Fenster.
+  - Großer Bau-Thread leert ein Fenster in ≈ 80 min → Engpass ist meist das Fenster, nicht die Woche. Lange Läufe so
+    legen, dass ein Fensterwechsel (alle 5 h) hineinfällt.
+  - Hochrechnung Sammellauf 2 (baueOrt): 40–50 Pkt., tatsächlich ≈ 10–12. Lehre: Schätzungen großer Läufe lagen um
+    Faktor ≈ 4 zu hoch; nach Anzeige vorher/nachher schätzen, nicht hochrechnen.
 - Form der Zeile (Zahlen nur als Beispiel): „Woche 75 %, Fable 71 %; bis Mo 17:00 gebraucht ≈ 30, Rücklage 2 (Annahme)
   → es fehlen ≈ 7; der Lauf wartet bis nach dem Reset.“
 
