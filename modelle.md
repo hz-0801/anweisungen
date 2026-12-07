@@ -392,7 +392,7 @@ davor Ultra). Holgers Abo-Wahl wird nicht wieder aufgerollt.
 - Gemessen wird nur, wenn ein Bau allein läuft. Holgers Screenshots sind freiwillig.
 - Jede Messung in `aufgabenbank-privat/bau/messung/prognosen.csv` (Bau, Art, Prognose, gemessen, Abweichung, Ursache). Jede
   Abweichung > 30 % mit Ursache und angepasstem Schätzwert je Bauart.
-- Ziel: gute Prognosen, nicht die Anzeige. Ende der Probe: wenn die letzten 5 Messungen in Folge passen. Offen (Vorschlag Claude,
-  Holger entscheidet): ab 07.12. zählen nur Max-Messungen, Pro-Messungen bleiben als Verlauf in der Tabelle.
+- Ziel: gute Prognosen, nicht die Anzeige. Ende der Probe: wenn die letzten 5 Messungen in Folge passen. Holger 07.12.: Die Zählung
+  beginnt mit Max neu – es zählen nur Max-Messungen; Pro-Messungen bleiben als Verlauf in der Tabelle.
 - Messung 1 (Pro, 07.12.): Basisblatt + P10-Sammlung W154–157, Prognose 9, gemessen 7 (59 → 66 %), −22 %, passt; Dauer ≈ 65 min
   statt geschätzt 3 h.
