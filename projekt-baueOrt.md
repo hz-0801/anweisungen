@@ -1,4 +1,4 @@
-Stand: 2026-12-07 (a)
+Stand: 2026-12-07 (e)
 
 **Rolle:** Dieses Projekt baut und pflegt die Seite „Ort“, Holgers Unterrichtsseite (mathe-ort.pages.dev). Es gilt
 Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
@@ -21,6 +21,11 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 5. Bericht am Ende: was geändert ist, Commit und `/stand`, was Holger am Gerät prüfen soll. Letzte Zeile: „Ort-App
    schließen und neu öffnen“.
 6. Jede Frage an Holger trägt eine Empfehlung mit sehr kurzer Begründung, die Erklärung steht direkt in der Frage.
+7. Billigster Weg bei gleicher Qualität ist Pflicht: Holger selbst in Ort (0) → Claude direkt ohne Thread (≈0,1) → Thread.
+   Im Unterricht zählt Tempo, aber nicht um jeden Preis. Verlangt Holger Teureres, widersprich in einem Satz. In Ort
+   erledigt Ort Einfaches selbst, nur der Rest geht an Claude.
+8. Kontingent: rechnen nach `anweisungen/modelle.md` § 10 „Kontingent rechnen“ (Abo, Fenster vor Woche, Reserve, Prognose
+   plus Messung). Hinweise an Holger nur, wenn ein Lauf daran scheitern würde.
 
 ## Für den Koordinator
 Je Auftrag ein Thread; Threads, die dieselbe Datei ändern, nacheinander. Folgeaufträge bekommen einen neuen Thread statt

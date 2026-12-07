@@ -1,8 +1,8 @@
 # Modelle, Aufwand und Wochenkontingent
 
-Stand 2026-12-06 (a) (06.12.: § 8 Pro-Fenster gemessen; Lehrer 12.10.: Weg B; 14.11.: Ausnahme Anweisungen in § 3, § 7 Aufwand der Agenten setzt Claude;
+Stand 2026-12-07 (a) (07.12.: § 10 Kontingent rechnen, Abo Max; 06.12.: § 8 Pro-Fenster gemessen; Lehrer 12.10.: Weg B; 14.11.: Ausnahme Anweisungen in § 3, § 7 Aufwand der Agenten setzt Claude;
 § 2 Zurücksetzungen, § 8 Anzeige ablesen, § 9 Umzug rechnen). Gilt für alle Projekte. Lesen bei jeder Runde mit Agenten,
-bei jedem neuen Modell und einmal im Monat (Neubewertung, § 5). § 2 „Zurücksetzungen“, § 8 und § 9 sind Nachschlagestoff:
+bei jedem neuen Modell und einmal im Monat (Neubewertung, § 5). § 2 „Zurücksetzungen“, § 8, § 9 und § 10 sind Nachschlagestoff:
 einzeln lesen, wenn global.md „Kontingent“ oder „Kontextdisziplin“ dorthin verweist.
 
 ## 1 Ziel und Maß
@@ -238,14 +238,7 @@ Wochenrechnung, in Anteilen der Woche (1 Punkt = 1 %):
   durch die Messung.
 - Ergebnis = frei − Bedarf − Rücklage. Über 0: verfällt – Vorschlag aus dem Endspurt. Unter 0: fehlt – zurückstellen
   (§ 2 „Zurücksetzungen“).
-- Grenzen je Tag oder Stunde: Ultra hatte keine. Pro (ab 05.12.2026) hat das 5-Stunden-Fenster („Aktuelle Sitzung“ in der
-  Anzeige). Messung 06.12. (Woche begann So; Anzeige 14:32–15:36 MEZ, Sitzung/Woche 18/17 → 63/23):
-  - 1 % Sitzung ≈ 0,14 Wochenpunkte (0,13–0,16) → volles Fenster ≈ 14 Wochenpunkte → Woche ≈ 7 volle Fenster.
-  - Nicht 168 h ÷ 5 h = 33,6 Fenster: Die Woche ist nicht die Summe der Fenster.
-  - Großer Bau-Thread leert ein Fenster in ≈ 80 min → Engpass ist meist das Fenster, nicht die Woche. Lange Läufe so
-    legen, dass ein Fensterwechsel (alle 5 h) hineinfällt.
-  - Hochrechnung Sammellauf 2 (baueOrt): 40–50 Pkt., tatsächlich ≈ 10–12. Lehre: Schätzungen großer Läufe lagen um
-    Faktor ≈ 4 zu hoch; nach Anzeige vorher/nachher schätzen, nicht hochrechnen.
+- Grenzen je Tag oder Stunde, Fenster und Messwerte je Abo: § 10. Erst das Fenster rechnen, dann die Woche.
 - Form der Zeile (Zahlen nur als Beispiel): „Woche 75 %, Fable 71 %; bis Mo 17:00 gebraucht ≈ 30, Rücklage 2 (Annahme)
   → es fehlen ≈ 7; der Lauf wartet bis nach dem Reset.“
 
@@ -341,3 +334,65 @@ als Eingabe und gibt „umziehen ja/nein“ mit der Rechnung in einer Zeile aus.
   Mittel 252 000 je Anfrage, Anweisungen und Werkzeugliste tragen 62 % (Sockel ≈ 156 000 – bestätigt W123). Rund 35 Anfragen
   dienten nur dem Empfang von Meldungen der Hintergrund-Arbeiter: Arbeiter im Vordergrund in einem Block starten.
 - Werkstatt 127 (01.12. 23:39 – 02.12. 02:50, Chat Fable maximal; Chatstart, Probe im Chat, Nacht-Runde „Ort“ mit 14 Agenten Opus geführt, Veröffentlichen, Übertragen auf den Rechner, zwei Grenzen der Plattform umgangen): Anzeige 23:42 → 02:44: Woche 36 % → 45 %, Fable 62 % → 72 % (darin der Abschluss der Buchrunde in W125); Agenten 2,94 Mio Opus roh. Die Zahl der Anfragen des Chats ist nicht ausgewertet; der Verlauf ist lang, Umzug am Phasenende angeboten. Einzelwerte: mathe-nachhilfe plan.md § 7 „Messung Nacht-Runde „Ort““.
+
+## 10 Kontingent rechnen
+
+Regel: global.md „Kontingent“, Projektanweisungen verweisen hierher. Abo seit 07.12.2026: **Max** (vorher Pro ab 05.12.,
+davor Ultra). Holgers Abo-Wahl wird nicht wieder aufgerollt.
+
+### Abo-Arten (Stand 07.12.2026)
+
+| Abo | Preis/Monat | 5-h-Fenster | Woche |
+|---|---|---|---|
+| Pro | 20 $ | ja | 1× |
+| Max | 100 $ | ja, 5× Pro | 5× Pro; Fable eigenes Wochenlimit |
+| Ultra (= früher Max 20x) | 200 $ | keins, sobald das Konto verifiziert ist | 10× Pro; Fable ≤ 50 % der Woche |
+
+- Amtlich: Max = „five times the Pro plan's usage every five hours and every week“; Fünf-Stunden-Limit, Wochenlimit für alle
+  Modelle, eigenes Wochenlimit für Fable; Wochenreset zu fester Zeit je Konto, sichtbar unter Einstellungen > Nutzung
+  (support.claude.com Artikel 11049741, gelesen 07.12.2026). Ältere Fassungen von Artikel 11014257/8324991 nennen noch „Max
+  5x/20x“ – überholt.
+- Ultra-Spalte, Pro-Preis: Sekundärquelle (buildmvpfast.com, 04.11.2026; gilt seit 30.10.2026). Ultra verifiziert = in der
+  Anzeige keine Zeile „Aktuelle Sitzung“.
+- Wechsel nach oben: wirkt sofort; der Abrechnungszeitraum beginnt am Tag des Wechsels neu; berechnet wird ein voller Monat
+  abzüglich des ungenutzten Rests (Artikel 11049752, 16607638; § 2). Folge: Verlängerung nicht mehr am 5., sondern am 7. –
+  an der Abo-Seite prüfen. Ob der Pro-Verbrauch der laufenden Woche mitzählt: offen, an der Anzeige ablesen.
+
+### Rechnen
+
+1. Fenster zuerst: Punkte bis Fensterende = Sitzungsrest (%) × f. f = Wochenpunkte je 1 % Sitzung (Messwerte unten).
+2. Dann Woche: verfügbar bis Wochenreset = min(Wochenrest, Fenster bis Reset × 100 × f). Wochenrest ist nur nutzbar, soweit
+   Fenster bis zum Reset reichen (Fehler 07.12. 11:07: „Woche verfällt, also bauen“ trotz knappem Fenster).
+3. Reserve zuerst abziehen: Mo 15:30–18:00 MEZ Blattbestellungen der Schüler; Bauläufe Mo 12–18 Uhr pausieren.
+4. Ablesen: § 8. Wer billiger abliest, sagt es vorher: Holger selbst 0, Thread ≈ 0,2.
+
+### Messwerte Pro (05.–07.12.2026; nicht auf Max übertragen)
+
+- 06.12. 14:32–15:36 MEZ, Sitzung/Woche 18/17 → 63/23: f ≈ 0,14 (0,13–0,16) → volles Fenster ≈ 14 Wochenpunkte → Woche ≈ 7
+  volle Fenster. Nicht 168 h ÷ 5 h = 33,6: Die Woche ist nicht die Summe der Fenster.
+- Großer Bau-Thread leerte ein Fenster in ≈ 80 min → Engpass war das Fenster, nicht die Woche.
+- Hochrechnung Sammellauf 2 (baueOrt): 40–50 Pkt. geschätzt, ≈ 10–12 tatsächlich – nach Anzeige vorher/nachher schätzen,
+  nicht hochrechnen.
+
+### Für Max neu messen
+
+- f: Skaliert Max Fenster und Woche beide mit 5× (Artikel 11049741), bleibt f ≈ 0,14 und die Woche ≈ 7 volle Fenster
+  (Annahme). Eine Messung wie am 06.12. (Sitzung/Woche viermal in einer Stunde) bestätigt oder ersetzt das.
+- Fensterdauer: Bleibt der Bau-Thread gleich teuer, leert er ein Max-Fenster erst in ≈ 400 min > 5 h (Schätzung) – ein
+  einzelner Thread stößt dann nicht mehr ans Fenster, erst parallele. Messen: Sitzung % nach einer Stunde Bau allein.
+- Wochenreset-Zeit und ob der Pro-Verbrauch mitzählt: einmal ablesen.
+- Bis gemessen: Pro-Werte nicht verwenden; Fenster wie Woche nach Anzeige.
+- Hinweise an Holger knapp: Kontingent nur nennen, wenn ein Lauf daran scheitern würde (Holger 07.12.: will nicht ständig
+  aufs Kontingent schauen).
+
+### Regel auf Probe: Prognose plus Messung (Holger 07.12. 09:31)
+
+- Bauten ab 3 Wochenpunkten: Prognose beim Start; der Thread liest die Anzeige vorher und nachher selbst ab (Desktop-App
+  offen nötig, sonst entfällt die Messung, nicht fragen). Bericht: „Prognose X, gemessen Y“; passt = ±30 %.
+- Gemessen wird nur, wenn ein Bau allein läuft. Holgers Screenshots sind freiwillig.
+- Jede Messung in `aufgabenbank-privat/bau/messung/prognosen.csv` (Bau, Art, Prognose, gemessen, Abweichung, Ursache). Jede
+  Abweichung > 30 % mit Ursache und angepasstem Schätzwert je Bauart.
+- Ziel: gute Prognosen, nicht die Anzeige. Ende der Probe: wenn die letzten 5 Messungen in Folge passen. Offen (Vorschlag Claude,
+  Holger entscheidet): ab 07.12. zählen nur Max-Messungen, Pro-Messungen bleiben als Verlauf in der Tabelle.
+- Messung 1 (Pro, 07.12.): Basisblatt + P10-Sammlung W154–157, Prognose 9, gemessen 7 (59 → 66 %), −22 %, passt; Dauer ≈ 65 min
+  statt geschätzt 3 h.
