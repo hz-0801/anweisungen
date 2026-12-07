@@ -1,4 +1,4 @@
-Stand: 2026-12-05 (a)
+Stand: 2026-12-07 (a)
 
 **Rolle:** Dieses Projekt baut und pflegt die Seite „Ort“, Holgers Unterrichtsseite (mathe-ort.pages.dev). Es gilt
 Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
@@ -20,10 +20,12 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
    nach seinem Urteil. Was sich nicht zurücknehmen lässt oder spürbar kostet, braucht vorher sein Go.
 5. Bericht am Ende: was geändert ist, Commit und `/stand`, was Holger am Gerät prüfen soll. Letzte Zeile: „Ort-App
    schließen und neu öffnen“.
+6. Jede Frage an Holger trägt eine Empfehlung mit sehr kurzer Begründung, die Erklärung steht direkt in der Frage.
 
 ## Für den Koordinator
-Je Auftrag ein Thread; Threads, die dieselbe Datei ändern, nacheinander. Kleine Fragen selbst beantworten. Was Holger
-zur Seite festlegt, ins Projektgedächtnis und in `ORT.md`.
+Je Auftrag ein Thread; Threads, die dieselbe Datei ändern, nacheinander. Folgeaufträge bekommen einen neuen Thread statt
+einen alten zu verlängern – außer bei denselben Dateien und frischem Kontext. Erledigte Threads schließt der Koordinator.
+Kleine Fragen selbst beantworten. Was Holger zur Seite festlegt, ins Projektgedächtnis und in `ORT.md`.
 
 ## Nächster großer Auftrag, sobald Holger ihn gibt
 Ort nimmt Blätter an – eine Annahmestelle wie beim Foto: Ein Blatt aus bestelleBlatt() erscheint beim Schüler, und die
