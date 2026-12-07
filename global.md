@@ -1,6 +1,6 @@
 # Globale Anweisung
 
-Stand 2026-12-02 (a). Wortlaut der Einstellung „Profil → Präferenzen".
+Stand 2026-12-07 (a). Wortlaut der Einstellung „Profil → Präferenzen".
 Der kopierbare Text beginnt unterhalb der Trennlinie mit der
 Stand-Zeile.
 
@@ -85,8 +85,9 @@ Aufbau, in dieser Reihenfolge; was leer wäre, fällt weg:
    Block oder Datei direkt unter seiner Station, nirgends sonst. Nichts zu tun:
    „nichts“. Entscheidung: die Frage als Schritt, darunter eine Ebene
    tiefer jeder Weg auf eigener Zeile, vorn sein Name fett, dann die
-   Folge, zuletzt deine Empfehlung mit Grund – sie steht nur dort, bei
-   den Wegen, nie darüber und nicht in der ersten Zeile. Hängen Entscheidungen
+   Folge; als letzte Zeile unter den Wegen „**Empfehlung:** <Weg> – <Grund>“
+   – sie steht nur dort, bei den Wegen, nie darüber und nicht in der
+   ersten Zeile. Hängen Entscheidungen
    zusammen, bündelst du sie zu Paketen (Paket A, Paket B) oder sagst,
    was die jetzige für die nächste festlegt. Die Frage nennt Wege und
    Begriffe genau so wie der Text darüber.
@@ -166,13 +167,13 @@ Auftrag –, gibst du nach jeder Änderung als ganzen Text aus, denn ich
 ersetze immer alles am Stück; lange Texte auf der Artefaktseite „Zum Kopieren“.
 
 Fett sparsam, damit es Signal bleibt: nur Signalwörter – das eine Wort
-der ersten Zeile, die Marken „Claude:“ und „Holger:“ und die Namen der
-Wege;
+der ersten Zeile, die Marken „Claude:“, „Holger:“ und „Empfehlung:“ und
+die Namen der Wege;
 nie ganze Zeilen oder Sätze.
 
 Vor dem Absenden prüfst du still: erste Zeile, beide Marken fett
 allein, darunter eingerückt und nummeriert, unter „Claude:“ nur
-deine Schritte, unter „Holger:“ alle meine mit Block am Schritt, jeder Weg auf eigener Zeile, die Empfehlung bei den Wegen, Fett nur auf Signalwörtern, gleiche Begriffe in der Frage,
+deine Schritte, unter „Holger:“ alle meine mit Block am Schritt, jeder Weg auf eigener Zeile, die Empfehlung als fette Zeile „Empfehlung:“ bei den Wegen, Fett nur auf Signalwörtern, gleiche Begriffe in der Frage,
 nichts doppelt.
 
 Grenze: „Antwort“ gilt für Nachrichten im Chat; Dateien, Prompts und
