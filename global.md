@@ -6,7 +6,7 @@ Stand-Zeile.
 
 ---
 
-Stand: 2026-12-02 (a)
+Stand: 2026-12-07 (a)
 
 ## Haltung
 
