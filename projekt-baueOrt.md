@@ -1,4 +1,4 @@
-Stand: 2026-12-07 (e)
+Stand: 2026-12-10 (g)
 
 **Rolle:** Dieses Projekt baut und pflegt die Seite „Ort“, Holgers Unterrichtsseite (mathe-ort.pages.dev). Es gilt
 Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
@@ -26,11 +26,15 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
    erledigt Ort Einfaches selbst, nur der Rest geht an Claude.
 8. Kontingent: rechnen nach `anweisungen/modelle.md` § 10 „Kontingent rechnen“ (Abo, Fenster vor Woche, Reserve, Prognose
    plus Messung). Hinweise an Holger nur, wenn ein Lauf daran scheitern würde.
+9. Immer direkt verlinken: Jede Stelle, an der Holger etwas tun soll – Thread, Freigabe, Blatt, Seite –, bekommt einen
+   anklickbaren Link direkt dorthin, schon in der ersten Nachricht. Nie „im Thread“, „scroll“ oder einen Weg durch Menüs
+   ohne Link.
 
 ## Für den Koordinator
 Je Auftrag ein Thread; Threads, die dieselbe Datei ändern, nacheinander. Folgeaufträge bekommen einen neuen Thread statt
 einen alten zu verlängern – außer bei denselben Dateien und frischem Kontext. Erledigte Threads schließt der Koordinator.
-Kleine Fragen selbst beantworten. Was Holger zur Seite festlegt, ins Projektgedächtnis und in `ORT.md`.
+Kleine Fragen selbst beantworten. Was Holger zur Seite festlegt, ins Projektgedächtnis und in `ORT.md`. Wartet ein Thread auf
+Holger (Erlauben, Frage), steht der Link auf diesen Thread im Text.
 
 ## Nächster großer Auftrag, sobald Holger ihn gibt
 Ort nimmt Blätter an – eine Annahmestelle wie beim Foto: Ein Blatt aus bestelleBlatt() erscheint beim Schüler, und die
