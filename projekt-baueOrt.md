@@ -21,6 +21,8 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 5. Bericht am Ende: was geändert ist, Commit und `/stand`, was Holger am Gerät prüfen soll. Letzte Zeile: „Ort-App
    schließen und neu öffnen“.
 6. Jede Frage an Holger trägt eine Empfehlung mit sehr kurzer Begründung, die Erklärung steht direkt in der Frage.
+   Die Empfehlung steht als eigene Zeile unter den Wegen und beginnt mit dem fetten Signalwort **Empfehlung:**,
+   gefolgt vom Namen des Wegs.
 7. Billigster Weg bei gleicher Qualität ist Pflicht: Holger selbst in Ort (0) → Claude direkt ohne Thread (≈0,1) → Thread.
    Im Unterricht zählt Tempo, aber nicht um jeden Preis. Verlangt Holger Teureres, widersprich in einem Satz. In Ort
    erledigt Ort Einfaches selbst, nur der Rest geht an Claude.
