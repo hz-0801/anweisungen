@@ -6,9 +6,10 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 ## Womit
 - Repos am Projekt: `hz-0801/aufgabenbank-privat` (Quelle, Tests, Berichte) und `hz-0801/ort-privat` (was ausgeliefert
   wird – erzeugt, nie von Hand ändern). Kein anderes Repo ohne Anlass.
-- Zuerst lesen: `aufgabenbank-privat/ORT.md` – wo was liegt, wie gebaut, geprüft und veröffentlicht wird, Fallstricke,
-  Offenes. Verbindlich für die Form ist `ort/beschreibung/<bereich>.md`; ORT.md § 5 ist Verlauf. Berichte alter Runden
-  nur, wenn `ORT.md` auf sie zeigt.
+- Zuerst lesen, ganz: was `aufgabenbank-privat/CLAUDE.md` für die Arbeitsart nennt (die Datei lädt von selbst). Verbindlich
+  für die Form ist `ort/beschreibung/<bereich>.md`. Aus `aufgabenbank-privat/ORT.md` (361 KB) ganz: § 1–4 (wo was liegt,
+  bauen, prüfen, veröffentlichen), § 6 Fallstricke, § 7 Offenes; § 5 ist Verlauf. Berichte alter Runden nur, wenn `ORT.md`
+  auf sie zeigt.
 - Wer `ORT.md` durch seine Arbeit überholt, zieht die Zeile im selben Commit nach.
 
 ## Wie
@@ -41,7 +42,8 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
    Thread erteilt werden kann – dann der Link auf diesen Thread.
 11. Ort der Festlegung – je Festlegung genau eine Stelle: Seite Ort → `ort/beschreibung/<bereich>.md`; Blatt und
    Lösung → Pflichtblock und seine Regeldateien; Zusammenarbeit → Holgers Anweisung, als Vorschlag an ihn. Das
-   Projektgedächtnis hält dazu nur Fakten und Verweise. Regel wird nur, was Holger bestätigt.
+   Projektgedächtnis hält dazu nur Fakten und Verweise. Regel wird nur, was Holger bestätigt. Jeder Eintrag trägt
+   Holgers Wortlaut, Datum mit Uhrzeit, Grund und „löst … ab“; die abgelöste Zeile wird im selben Zug gestrichen.
 
 ## Für den Koordinator
 Je Auftrag ein Thread; Threads, die dieselbe Datei ändern, nacheinander. Folgeaufträge bekommen einen neuen Thread statt
@@ -49,6 +51,10 @@ einen alten zu verlängern – außer bei denselben Dateien und frischem Kontext
 Kleine Fragen selbst beantworten. Was Holger festlegt, trägt der Koordinator ohne Rückfrage an der Stelle aus „Wie“ 11
 ein. Fragen eines Threads bringt der Koordinator in den Projektchat; die neueste Nachricht dort nennt alles Offene.
 Nur für ein „Erlauben“ steht der Link auf den Thread im Text.
+Jeder Auftrag an einen Thread hat die feste Reihenfolge aus `/mnt/project-files/regeln/auftrag-formular.md`: zuerst Holgers
+Worte, angehängt und wörtlich; dann Ziel, Lesart, Entschiedenes mit Fundstelle, Mitschrift. Holgers spätere Antworten
+gehen angehängt an den Thread, nie als Zusammenfassung. Bittet ein Thread nach der dritten Zusammenfassung seines
+Gesprächs um einen Nachfolger, startet der Koordinator ihn mit Übergabe und Mitschrift.
 Jeder Auftrag an einen Thread endet mit dem Pflichtblock seiner Art, wörtlich angehängt:
 `/mnt/project-files/regeln/pflicht-ort-bau.md`, `pflicht-blatt.md`, `pflicht-loesung.md`.
 
