@@ -1,3 +1,6 @@
+STILLGELEGT 29.12.2026 (Holger 13:02 MEZ: bestellt wird nur noch über „＋ Neu“ in Ort). Diese Datei ist Archiv und wird
+nirgends mehr eingesetzt. Das Claude-Projekt bestelleBlatt() selbst besteht noch; archivieren oder löschen kann es nur Holger.
+
 Stand: 2026-12-05 (a)
 
 Dieses Projekt baut Mathe-Blätter auf Bestellung. Jede Nachricht von Holger ist eine Bestellung, außer er fragt

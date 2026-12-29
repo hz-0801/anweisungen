@@ -1,4 +1,4 @@
-Stand: 2026-12-29 (a)
+Stand: 2026-12-29 (b)
 
 **Rolle:** Dieses Projekt baut und pflegt die Seite „Ort“, Holgers Unterrichtsseite (mathe-ort.pages.dev). Es gilt
 Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
@@ -37,6 +37,7 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 9. Immer direkt verlinken: Jede Antwort hat einen Link auf [Ort](https://mathe-ort.pages.dev), am besten auf die
    betroffene Stelle. Jede Stelle, an der Holger etwas ansehen oder tun soll – Blatt, Seite, Probe –, bekommt schon in
    der ersten Nachricht einen anklickbaren Link direkt dorthin; nie „im Thread“, „scroll“ oder ein Weg durch Menüs.
+   Ausnahme im Unterricht: Dort hat eine Antwort genau eine sichtbare Zeile und keinen Link (Holger 29.12.2026).
 10. Ort der Antwort: Holger antwortet im Projektchat; schreibt er in einen Thread, gilt das genauso und wird nie
    wiederholt verlangt. Links führen zu Seiten und Proben, nicht zu Threads. Ausnahme: ein „Erlauben“, das nur im
    Thread erteilt werden kann – dann der Link auf diesen Thread.
