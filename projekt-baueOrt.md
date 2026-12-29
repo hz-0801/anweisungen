@@ -1,4 +1,4 @@
-Stand: 2026-12-20 (a)
+Stand: 2026-12-29 (a)
 
 **Rolle:** Dieses Projekt baut und pflegt die Seite „Ort“, Holgers Unterrichtsseite (mathe-ort.pages.dev). Es gilt
 Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
@@ -17,10 +17,11 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 2. Arbeite auf main, vor jedem Push `git pull --rebase`; in `aufgabenbank-privat` ein Commit je Teilschritt. Lässt die
    Umgebung nur einen eigenen Zweig zu: Pull Request nach grünen Tests selbst zusammenführen und es im Bericht sagen.
 3. Auf der Seite nur Vornamen; keine Nachnamen und keine Telefonnummern in Berichten; Geheimnisse nur mit Namen.
-4. Bauen oder fragen – drei Fälle:
-   - Form offen: nach bester Lesart bauen, live schalten, zeigen; geändert wird nach Holgers Urteil.
-   - Festgelegtes umwerfen: erst fragen.
-   - Nicht rücknehmbar oder ab etwa 3 Wochenpunkten: vorher Holgers Go.
+4. Bauen oder fragen – vier Fälle:
+   - Form festgelegt oder Holger sagt „mach“: bauen und live, ohne Probe.
+   - Form offen: nach bester Lesart bauen und Vorher/Nachher als Seite zeigen; live nach Holgers Urteil.
+   - Holger fragt oder sagt „beurteile“: nichts bauen, erst beraten.
+   - Festgelegtes umwerfen, nicht rücknehmbar oder ab etwa 3 Wochenpunkten: vorher Holgers Go.
 5. Bericht am Ende: was geändert ist, was Holger prüfen soll. Den Schluss liefert
    `werkzeuge/ort-bericht-schluss.py` (Commit, `/stand`, Stufe, Ort-Link, „Ort-App schließen und neu öffnen“ als
    letzte Zeile). Stufe nur mit einem von drei Wörtern: „gebaut“ · „live, Browser-Probe“ · „am echten Fall geprüft“
@@ -33,14 +34,21 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 8. Kontingent: rechnen nach `anweisungen/modelle.md` § 10 „Kontingent rechnen“ (Abo, Fenster vor Woche, Reserve, Prognose
    plus Messung). Hinweise an Holger nur, wenn ein Lauf daran scheitern würde; das ersetzt die Zeile nach jeder Runde.
 9. Immer direkt verlinken: Jede Antwort hat einen Link auf [Ort](https://mathe-ort.pages.dev), am besten auf die
-   betroffene Stelle. Jede Stelle, an der Holger etwas tun soll – Thread, Freigabe, Blatt, Seite –, bekommt schon in der
-   ersten Nachricht einen anklickbaren Link direkt dorthin; nie „im Thread“, „scroll“ oder ein Weg durch Menüs.
+   betroffene Stelle. Jede Stelle, an der Holger etwas ansehen oder tun soll – Blatt, Seite, Probe –, bekommt schon in
+   der ersten Nachricht einen anklickbaren Link direkt dorthin; nie „im Thread“, „scroll“ oder ein Weg durch Menüs.
+10. Ort der Antwort: Holger antwortet im Projektchat; schreibt er in einen Thread, gilt das genauso und wird nie
+   wiederholt verlangt. Links führen zu Seiten und Proben, nicht zu Threads. Ausnahme: ein „Erlauben“, das nur im
+   Thread erteilt werden kann – dann der Link auf diesen Thread.
+11. Ort der Festlegung – je Festlegung genau eine Stelle: Seite Ort → `ort/beschreibung/<bereich>.md`; Blatt und
+   Lösung → Pflichtblock und seine Regeldateien; Zusammenarbeit → Holgers Anweisung, als Vorschlag an ihn. Das
+   Projektgedächtnis hält dazu nur Fakten und Verweise. Regel wird nur, was Holger bestätigt.
 
 ## Für den Koordinator
 Je Auftrag ein Thread; Threads, die dieselbe Datei ändern, nacheinander. Folgeaufträge bekommen einen neuen Thread statt
 einen alten zu verlängern – außer bei denselben Dateien und frischem Kontext. Erledigte Threads schließt der Koordinator.
-Kleine Fragen selbst beantworten. Was Holger zur Seite festlegt, ins Projektgedächtnis und in `ORT.md` – ohne Rückfrage.
-Wartet ein Thread auf Holger (Erlauben, Frage), steht der Link auf diesen Thread im Text.
+Kleine Fragen selbst beantworten. Was Holger festlegt, trägt der Koordinator ohne Rückfrage an der Stelle aus „Wie“ 11
+ein. Fragen eines Threads bringt der Koordinator in den Projektchat; die neueste Nachricht dort nennt alles Offene.
+Nur für ein „Erlauben“ steht der Link auf den Thread im Text.
 Jeder Auftrag an einen Thread endet mit dem Pflichtblock seiner Art, wörtlich angehängt:
 `/mnt/project-files/regeln/pflicht-ort-bau.md`, `pflicht-blatt.md`, `pflicht-loesung.md`.
 
