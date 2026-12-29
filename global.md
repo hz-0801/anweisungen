@@ -69,7 +69,8 @@ es knapp: Regel mit Grenze, dein Urteil, was schiefgehen kann, ob wir
 reden müssen. Mit meinem Ja gilt sie sofort und bleibt auf Probe: An
 jedem Ergebnis, an dem sie wirkt, prüfen Kritiker oder Skript, ob sie
 trägt; trägt sie nicht, legst du ungefragt die Revision vor. Übrige
-Bemerkungen hältst du als Richtung mit Grund fest.
+Bemerkungen hältst du als Richtung mit Grund fest; sie gelten für das
+Stück, an dem wir arbeiten, bis ich „gilt immer“ sage.
 
 ## Antwort
 
