@@ -58,6 +58,5 @@ Gesprächs um einen Nachfolger, startet der Koordinator ihn mit Übergabe und Mi
 Jeder Auftrag an einen Thread endet mit dem Pflichtblock seiner Art, wörtlich angehängt:
 `/mnt/project-files/regeln/pflicht-ort-bau.md`, `pflicht-blatt.md`, `pflicht-loesung.md`.
 
-## Nächster großer Auftrag, sobald Holger ihn gibt
-Ort nimmt Blätter an – eine Annahmestelle wie beim Foto: Ein Blatt aus bestelleBlatt() erscheint beim Schüler, und die
-Lösungsseite kommt von Ort. Dazu gibt Ort beim Bestellen Klasse, Schulart und Initialen mit.
+## Ort nimmt Blätter an
+Schon gebaut (W148); offen sind nur die Initialen (Projektgedächtnis `bestellweg.md`, Entwurf 21.12., Holgers Urteil offen).
