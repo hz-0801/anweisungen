@@ -28,33 +28,16 @@ ist teurer als ein teurer, der sitzt.
   ein Reset gibt den auf Fable verbrauchten Teil der Woche zurück, nicht den übrigen; verfallen
   08.03.2027 (support.claude.com, Artikel 17506494). Ob die 50-%-Grenze für Fable 5.2 gilt,
   sagt Artikel 15424964 nicht (nennt nur Fable 5/5.1).
-- Lehrer: Ultra-Abo (= früher Max 20x, 200 $), 2 Fable-Resets, verfallen 09.03.2027 08:59 MEZ (Anzeige 09.11.).
+- Abo: Stand und Abo-Arten in § 10 „Kontingent rechnen“ (seit 07.12.2026 Max); die früheren Ultra-Angaben und Abläufe sind überholt.
 - Zurücksetzungen (Regel: global.md „Kontingent“, Zurückstellen statt zurücksetzen; mathe-nachhilfe plan.md Register
-  13.11.4, 14.11.18). Diese Fakten gelten, bis die Anzeige (§ 8) etwas anderes zeigt – den Lehrer nicht neu danach fragen; nur, was hier als offen markiert ist, einmal.
+  13.11.4, 14.11.18). Welche verfügbar sind und bis wann, zeigt die Anzeige (§ 8) – den Lehrer nicht danach fragen.
   - Fable-Zurücksetzung: füllt das Fable-Kontingent wieder auf und gibt der Woche zurück, was Fable davon verbraucht hat,
-    nicht die ganze Woche (Anzeige 13.11.: „Dein Wochenlimit wird dadurch nicht vollständig zurückgesetzt.“). Sie bringt
-    also höchstens 50 Wochenpunkte, bei vollem Fable-Balken. Ablauf 09.03.2027 08:59 MEZ.
-  - Wöchentliche Zurücksetzung: setzt das Wochenlimit zurück. Ablauf 10.12.2026 23:00 MEZ.
-  - Fable-Grenze: Fable verbraucht höchstens 50 % der Woche („bis zu 50 % deines Wochenlimits“, Anzeige 09.11.). Der
-    Fable-Balken zeigt den Anteil an diesem Rahmen: 63 % Fable = 31,5 Wochenpunkte (Anzeige 13.11.).
-  - Wie viele verfügbar sind, zeigt die Anzeige (§ 8, Filter „Zurücksetz“). Belegt 13.11. und 14.11. (Werkstatt 40): zwei –
-    eine Fable, eine wöchentliche. Die Zeile „Lehrer: Ultra-Abo …“ darüber ist Stand 09.11.; es gilt dieser Punkt.
-  - Auf der Abo-Seite ist die Herabstufung von Ultra auf Pro zum 05.12.2026 eingestellt (Lehrer 14.11. Werkstatt 40). Das ist
-    ein Wunsch, keine Frist (Lehrer 24.11. W96: „Das ist aber nicht fest … Wenn mir danach ist, das Ultra … noch einen Monat
-    länger laufen zu lassen, dann lasse ich es weiterlaufen“; Register 16.11.13). Claude setzt keine Abo-Entscheidung als Termin.
-    Bleibt es dabei: letzte volle Abo-Woche Mo 23.11. 17:00 – Mo 30.11. 17:00; die Woche ab 30.11. ist nur bis 05.12. Ultra. Die
-    wöchentliche Zurücksetzung spätestens in der Woche ab 30.11. vor dem 05.12. ziehen. Danach sind beide
-    Zurücksetzungen wertlos.
-    Uhrzeit der Herabstufung: 05.12.2026 11:09:57 MEZ (claude.ai/api/organizations/<org>/subscription_details, Felder next_charge_at und
-    scheduled_downgrade.date = 2026-12-05T10:09:57Z, plan_type pro_monthly; abgelesen 05.12. 03:12 W147). Hotmail hilft dafür nicht: Der Outlook-Zugang gibt
-    Konto-Mails von Anthropic nicht heraus. Ultra hat laut Preisseite das Zehnfache, Max das Fünffache der Pro-Woche; Pro hat dazu ein Fünf-Stunden-Fenster
-    (Sekundärquellen thenewstack.io/claude-ultra-session-limit, ssdnodes.com/learn/cancel-or-downgrade-claude-plan, gelesen 05.12.) – nach dem Wechsel an der
-    Anzeige prüfen (usage „five_hour“ ist unter Ultra null). Ob der Ultra-Verbrauch der Woche nach der Herabstufung gegen das Pro-Limit zählt: offen, keine amtliche Quelle.
+    nicht die ganze Woche (Anzeige 13.11.: „Dein Wochenlimit wird dadurch nicht vollständig zurückgesetzt.“).
+  - Wöchentliche Zurücksetzung: setzt das Wochenlimit zurück.
   - Hochstufen mitten im Abrechnungszeitraum geht jederzeit und wirkt sofort; der Zeitraum beginnt am Tag des Wechsels neu, berechnet wird ein voller Monat des neuen Abos abzüglich des ungenutzten Rests des alten (support.claude.com Artikel 11049752, 16607638; gelesen 04.12.2026 W145).
   - Wann gezogen wird, steht im Register: 13.11.4 (Fable zur Wochenmitte bei vollem Fable-Balken vor einem großen Lauf;
     die wöchentliche bei fast vollem Wochenbalken, spätestens in der letzten vollen Abo-Woche) und 14.11.18 (kurz vor dem
     Reset nie – was fehlt, wird zurückgestellt; am Wochenende gezogen verfällt das meiste am Montag).
-  Ultra hat eine eigene Wochengrenze für Fable: „bis zu 50 % deines Wochenlimits“ (Nutzungsanzeige 09.11.).
   Unabhängig (Artificial Analysis Intelligence Index, 09.11.): Opus 5.5 high 52 Punkte, 56 M Ausgabe-Token,
   3,46 $ und 9,5 min je Aufgabe; Opus 5.5 max 59, 218 M, 10,04 $, 25,4 min; Fable 5.2 high 62, 85 M Ausgabe-
   und 7,9 Mrd Eingabe-Token (Opus high 4,7 Mrd); Fable 5.2 max 65, ≈ 26,5 $ je Aufgabe. Daraus geschätzt:
@@ -224,7 +207,7 @@ Ablesen:
 3. Die Zeilen mit „%“, „Woche“, „Fable“ und „Zurücksetz“ herausfiltern: Stand der Woche, Fable-Balken, Zeitpunkt des
    Resets, verfügbare Zurücksetzungen mit Ablauf.
 
-- Ohne Desktop-App gibt es keinen eingebauten Browser: Am Chatstart nennst du die Zeile „Woche“ aus plan.md „Jetzt“ mit
+- Ohne Desktop-App gibt es keinen eingebauten Browser: Am Chatstart (nur altes Projekt mathe-nachhilfe; sonst § 10) nennst du die Zeile „Woche“ aus plan.md „Jetzt“ mit
   ihrem Datum und fragst nicht; ein Bild erbittest du nur vor einer Runde oder einem Vorschlag ab etwa 3 Punkten.
 - Kosten: unter 0,01 Wochenpunkten je Chat. Getestet 14.11. Werkstatt 39 (abgelesen: 75 %).
 
