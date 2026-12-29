@@ -1,10 +1,16 @@
 [
  {
-  "titel": "Globale Anweisung 2026-12-10 (b)",
+  "titel": "Globale Anweisung 2026-12-29 (b)",
   "wohin": "Claude → Einstellungen → Persönliche Präferenzen: alten Text ganz ersetzen",
   "link": "https://claude.ai/settings/profile",
   "datei": "../global.md",
-  "ab": "Stand: 2026-12-10"
+  "ab": "Stand: 2026-12-29"
+ },
+ {
+  "titel": "Projektanweisung baueOrt() 2026-12-29 (b)",
+  "wohin": "Claude → Projekt baueOrt() → Projekteinstellungen → Anweisungen: alten Text ganz ersetzen",
+  "datei": "../projekt-baueOrt.md",
+  "ab": "Stand: 2026-12-29"
  },
  {
   "titel": "Projektanweisung verbessereBlätter() 2026-11-30 (b)",
@@ -15,7 +21,8 @@
  },
  {
   "titel": "Bestellung starten",
-  "wohin": "Claude → Projekt verbessereBlätter() → neuer Chat: als erste Nachricht schicken (keine Anweisung!)",
-  "text": "Bestellung nach blattbau/bestellauftrag.md – häng hz-0801/aufgabenbank, hz-0801/aufgabenbank-privat und hz-0801/blattbau mit Schreibzugang und hz-0801/mathe-nachhilfe lesend an und veröffentliche die Tagesseite."
+  "wohin": "Stillgelegt 29.12.2026: bestellt wird nur über „＋ Neu“ in Ort",
+  "text": "Bestellung nach blattbau/bestellauftrag.md – häng hz-0801/aufgabenbank, hz-0801/aufgabenbank-privat und hz-0801/blattbau mit Schreibzugang und hz-0801/mathe-nachhilfe lesend an und veröffentliche die Tagesseite.",
+  "erledigt": true
  }
 ]

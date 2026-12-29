@@ -200,7 +200,7 @@ Zugriff:
   `C:\Users\holge\OneDrive\Desktop\Rohscans`. Rohscans nie löschen. Graue Scans (Papier nicht weiß) nicht aufhellen,
   sondern als Liste zum Nachscannen melden (Probe 09.12.: Aufhellen verlor Text). Zugriff je Sitzung mit
   device_request_folder_access; den Lehrer nicht nach dem Ort fragen.
-- Unbekanntes Wort vom Lehrer (Lehrer 09.12., „sanft“): zuerst in allen angehängten Repos samt Historie suchen
+- Unbekanntes Wort vom Lehrer (Lehrer 09.12., „sanft“): zuerst in allen angehängten Repos samt Historie suchen Seit 29.12.2026 steht die Regel allgemein in global.md „Nachsehen statt erinnern“ (Erst suchen, dann fragen).
   (`git grep` über alle Zweige, `git log --all --grep`), erst dann fragen.
 - Rechner aus: Drive-Zugang im Chat nur für Suche und Text
   (search_files, read_file_content). Dateien laufen dort als base64
