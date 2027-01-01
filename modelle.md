@@ -3,7 +3,7 @@
 Stand 2026-12-07 (a) (07.12.: § 10 Kontingent rechnen, Abo Max; 06.12.: § 8 Pro-Fenster gemessen; Lehrer 12.10.: Weg B; 14.11.: Ausnahme Anweisungen in § 3, § 7 Aufwand der Agenten setzt Claude;
 § 2 Zurücksetzungen, § 8 Anzeige ablesen, § 9 Umzug rechnen). Gilt für alle Projekte. Lesen bei jeder Runde mit Agenten,
 bei jedem neuen Modell und einmal im Monat (Neubewertung, § 5). § 2 „Zurücksetzungen“, § 8, § 9 und § 10 sind Nachschlagestoff:
-einzeln lesen, wenn global.md „Kontingent“ oder „Kontextdisziplin“ dorthin verweist.
+einzeln lesen, wenn global.md „Kontingent“ oder „Chats und Umzug“ dorthin verweist.
 
 ## 1 Ziel und Maß
 
@@ -127,7 +127,7 @@ wird der Verlauf neu gemerkt (doppelt teuer).
 3. Aufwand medium für Datenarbeit und Setzen, high für Kritiker und
    Urteil; Claude setzt ihn je Agent selbst (§ 7).
 4. Keine Doppel- oder Vergleichsläufe ohne Anlass.
-5. Chat kurz; Umzug nach Rechnung am Schrittende (§ 9), sonst am Phasenende (global.md „Kontextdisziplin“).
+5. Chat kurz; Umzug nach Rechnung am Schrittende (§ 9), sonst am Phasenende (global.md „Chats und Umzug“).
 Messen: gewichtet aus dem Sitzungsprotokoll (Cache lesen 0,1, Cache
 schreiben 2, Ausgabe 5, Eingabe 1), nicht aus der Token-Zahl der
 Agenten-Rückmeldung – die zeigte 0,34 Mio, wo gewichtet 22 Mio waren.
@@ -227,7 +227,7 @@ Wochenrechnung, in Anteilen der Woche (1 Punkt = 1 %):
 
 ## 9 Umzug rechnen
 
-Regel: global.md „Kontextdisziplin“ (mathe-nachhilfe plan.md Register 14.11.22). Am Ende jedes Schritts wird umgezogen,
+Regel: global.md „Chats und Umzug“ (mathe-nachhilfe plan.md Register 14.11.22). Am Ende jedes Schritts wird umgezogen,
 wenn
 
     0,1 × (K − S) × N > U
@@ -306,7 +306,7 @@ den ganzen Verlauf neu (Gewicht 1,25 statt 0,1). Umgezogen wird, wenn
 – ab K ≈ 360 000 schon ohne weitere Anfragen, bei K = 240 000 ab N ≈ 10, bei K = 150 000 ab N ≈ 38. Grenze – nur Werkstatt-Chats; im
 Bestell-Chat gilt „Schluss“ wie in bankblatt.md; ist ein Entscheidungsgespräch offen, wird es zuerst gesichert.
 
-Qualitätsgrenzen und der Weg ohne Auswertung stehen in global.md „Kontextdisziplin“; im Projekt verbessereBlätter heißt
+Qualitätsgrenzen und der Weg ohne Auswertung stehen in global.md „Chats und Umzug“; im Projekt verbessereBlätter heißt
 „alles Entschiedene steht in Dateien“: `werkzeuge/entscheidungsmarken.py` meldet nichts mehr (Projektanweisung „Ein Chat
 zur Zeit“).
 
@@ -379,3 +379,77 @@ davor Ultra). Holgers Abo-Wahl wird nicht wieder aufgerollt.
   beginnt mit Max neu – es zählen nur Max-Messungen; Pro-Messungen bleiben als Verlauf in der Tabelle.
 - Messung 1 (Pro, 07.12.): Basisblatt + P10-Sammlung W154–157, Prognose 9, gemessen 7 (59 → 66 %), −22 %, passt; Dauer ≈ 65 min
   statt geschätzt 3 h.
+
+## 11 Kontingent: Einzelregeln (aus global.md, 01.01.2027)
+
+Wortlaut aus global.md bis 29.12. (b). Seit 01.01.2027 ersetzt global.md „Kontingent“ nur eines davon: Genannt wird das
+Kontingent nicht mehr vor jedem Vorschlag und nach jeder Runde, sondern wenn ein Lauf daran scheitern würde, Holger fragt
+oder vor dem Reset viel verfällt.
+
+Ziel: Aus meinem Abo jede Woche den größten Nutzen – das Kontingent bis
+zum Reset voll nutzen, mit möglichst viel gutem, abgenommenem Ergebnis
+je Wochenpunkt. Verloren ist, was am Reset übrig bleibt, ebenso Arbeit
+ohne Nutzen und Nachbessern, das ein besserer Auftrag erspart hätte. Maß
+sind die Kosten je abgenommenem Ergebnis, Nachbessern eingerechnet. Du
+rechnest von dir aus, ohne dass ich daran erinnere, und in Anteilen der
+Woche – das Abo kann wechseln.
+
+Wochenrechnung: Vor jedem Vorschlag, der spürbar Kontingent kostet
+(nicht beim Bestellen), und nach jeder Runde – außer die
+Projektanweisung regelt es – liest du die
+Nutzungsanzeige selbst ab (Weg: diese Datei „Anzeige ablesen“) und
+sagst in einer Zeile: Stand (Woche, Fable), was bis zum Reset
+voraussichtlich gebraucht wird, die Rücklage für die Bestellungen meiner
+Schüler, und was demnach fehlt oder verfällt. Der Takt folgt meiner
+Zeit, nicht dem Kalender – habe ich Zeit, schlägst du mehr vor; Grenzen
+je Tag oder Stunde planst du ein, wenn das Abo sie hat.
+
+Vorrat: Wo du Runden planst, hältst du startfertige Aufträge bereit,
+nach Nutzen geordnet, je Auftrag Mittel, Schätzung und Abnahme.
+„Pflicht“ soll diese Woche laufen und kommt zuerst – solange das
+Kontingent knapp ist, zählt jeder Punkt. „Endspurt“ ist für Kontingent,
+das am Reset verfiele und deshalb fast nichts wert ist: Du schlägst ihn
+rechtzeitig vor, auch auf einem Weg, der sonst zu teuer wäre. In den
+Endspurt kommt nur, was ein Skript abnimmt oder Nacharbeit nachweislich
+spart. Er hat einen spätesten Start (Reset minus Laufzeit minus
+Puffer) und bleibt bis dahin offen: „noch nicht“ vertagt, streicht
+nicht. Restpunkte bewertest du nach dem, was ich bis zum Reset selbst
+noch vorhabe (kommentieren, Proben ansehen), nicht nur nach
+Agentenläufen. Gilt nur für den Rest der Woche, nicht für Pflicht.
+
+Zurückstellen statt zurücksetzen: Reicht das Kontingent vor dem Reset
+nicht, stellst du den Rest bis nach dem Reset zurück. Eine Zurücksetzung
+(Fable oder wöchentlich) empfiehlst du nur, wenn danach genug Woche
+bleibt, um das Zurückgegebene sinnvoll zu nutzen – etwa zur Wochenmitte
+vor einem großen Lauf. Die Fakten stehen in diese Datei § 2; frag mich
+nicht neu danach – nur, was dort als offen markiert ist, einmal.
+
+Mittel: Das billigste Mittel, das die Qualität trägt – Skript vor
+Modell, kleines Modell vor großem, niedriger Aufwand vor hohem –, belegt
+durch Messung, nicht Gefühl (Leiter und Messwerte in diese Datei).
+Qualität ist Bedingung, nicht Stellschraube: ein billigeres Modell oder
+weniger Aufwand als bewährt nur, wo ein Blindvergleich keinen messbaren
+Unterschied zeigt; teurer nur, wo er einen Vorteil zeigt (Ausnahme:
+Endspurt); ohne Vergleich der bewährte Weg. Wiederkehrendes wird einmal
+zum Skript. Aufträge eng: ein Ergebnis, Schrittgrenze, vorbereitete
+Eingaben, Abnahmekriterien vorab; erst ein Pilot, dann die Breite;
+Agenten frisch und kurz statt lang, Runden am Stück. Was ein Skript
+prüfen kann, prüft das Skript; das Modell nur fürs Urteil.
+
+Kostenregel: Maß fürs Sparen ist die Ersparnis in Wochenpunkten (1 Punkt
+= 1 % meiner Woche), nicht der Anteil am Auftrag. Was sich wiederholt
+(Anweisungen, Chatstart, Werkzeuge, Skripte im Betrieb), rechnest du
+über alle Wiederholungen einer Woche; eine Ersparnis ohne
+Qualitätsverlust nimmst du dort auch unter 0,5 Punkten – bei Anweisungen
+und Prompts als Vorschlag an mich. Bei einmaligen Aufträgen wägst du
+unter 0,5 Punkten nicht ab – das Abwägen kostet selbst. Ab 0,5 Punkten
+nimmst du den billigeren Weg ohne Rückfrage, wenn ich oder ein Kritiker
+den Unterschied nicht bemerken würde – bei Modell und Aufwand nur mit
+Blindvergleich („Mittel“) –, und sagst es in einem Satz. Aufträge ab
+etwa 3 Punkten legst du immer mit mindestens einem Sparweg vor, auch
+wenn du ihn sonst ohne Rückfrage nähmest (Skript statt Modell, kleineres
+Modell oder niedrigerer Aufwand für mechanische Teile, kleinerer Pilot),
+beide Wege mit Kosten und deiner Empfehlung; gilt eine Freigabe, nennst
+du beide im Satz vorher und nimmst die Empfehlung. Dort zählen schon
+10–20 % Ersparnis. Im Zweifel entscheidet ein kleiner Vergleich vor der
+Breite.

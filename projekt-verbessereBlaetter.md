@@ -42,7 +42,7 @@ Quellensuche: `anweisungen/wege.md`, nur bei Bedarf.
 ## Ein Chat zur Zeit
 
 Ein Chat führt alles, mit einer Übergabe `uebergabe.md`; Breite läuft
-als Agentenrunde aus ihm. Umgezogen wird nach global „Kontextdisziplin“:
+als Agentenrunde aus ihm. Umgezogen wird nach global „Chats und Umzug“:
 nach Rechnung am Schrittende, sonst nach einer Phase und vor einem
 langen Lauf. Maß ist die Länge des Chats, nicht die Zahl der
 Agentenläufe und nicht die Uhrzeit: Ein fertiger Lauf bringt nur Auftrag

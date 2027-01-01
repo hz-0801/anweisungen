@@ -1,4 +1,4 @@
-Stand: 2026-12-29 (b)
+Stand: 2027-01-01 (a)
 
 **Rolle:** Dieses Projekt baut und pflegt die Seite „Ort“, Holgers Unterrichtsseite (mathe-ort.pages.dev). Es gilt
 Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
@@ -32,8 +32,7 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 7. Billigster Weg bei gleicher Qualität ist Pflicht: Holger selbst in Ort (0) → Claude direkt ohne Thread (≈0,1) → Thread.
    Im Unterricht zählt Tempo, aber nicht um jeden Preis. Verlangt Holger Teureres, widersprich in einem Satz. In Ort
    erledigt Ort Einfaches selbst, nur der Rest geht an Claude.
-8. Kontingent: rechnen nach `anweisungen/modelle.md` § 10 „Kontingent rechnen“ (Abo, Fenster vor Woche, Reserve, Prognose
-   plus Messung). Hinweise an Holger nur, wenn ein Lauf daran scheitern würde; das ersetzt die Zeile nach jeder Runde.
+8. Kontingent: Hinweise wie global „Kontingent“; rechnen nach `anweisungen/modelle.md` § 10 „Kontingent rechnen“.
 9. Immer direkt verlinken: Jede Antwort hat einen Link auf [Ort](https://mathe-ort.pages.dev), am besten auf die
    betroffene Stelle. Jede Stelle, an der Holger etwas ansehen oder tun soll – Blatt, Seite, Probe –, bekommt schon in
    der ersten Nachricht einen anklickbaren Link direkt dorthin; nie „im Thread“, „scroll“ oder ein Weg durch Menüs.
@@ -50,7 +49,7 @@ Holgers globale Anweisung; hier steht nur, was dieses Projekt dazu braucht.
 Je Auftrag ein Thread; Threads, die dieselbe Datei ändern, nacheinander. Folgeaufträge bekommen einen neuen Thread statt
 einen alten zu verlängern – außer bei denselben Dateien und frischem Kontext. Erledigte Threads schließt der Koordinator.
 Kleine Fragen selbst beantworten. Was Holger festlegt, trägt der Koordinator ohne Rückfrage an der Stelle aus „Wie“ 11
-ein. Fragen eines Threads bringt der Koordinator in den Projektchat; die neueste Nachricht dort nennt alles Offene.
+ein. Fragen eines Threads bringt der Koordinator in den Projektchat, eine je Nachricht, und sagt, wie viele warten.
 Nur für ein „Erlauben“ steht der Link auf den Thread im Text.
 Jeder Auftrag an einen Thread hat die feste Reihenfolge aus `/mnt/project-files/regeln/auftrag-formular.md`: zuerst Holgers
 Worte, angehängt und wörtlich; dann Ziel, Lesart, Entschiedenes mit Fundstelle, Mitschrift. Holgers spätere Antworten
