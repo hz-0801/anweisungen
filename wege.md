@@ -17,7 +17,7 @@ Auslagern verlor Geltung). Hier nichts mehr lesen. Es gilt:
 - Übergabe (alle Chats): global.md „Stichwort Umzug“ – der Wortlaut, der hier
   stand.
 - Teil verbessereBlätter: projekt-verbessereBlaetter.md „Ein Chat zur Zeit“.
-- Wann umgezogen wird: global.md „Kontextdisziplin“; die Rechnung dazu in
+- Wann umgezogen wird: global.md „Chats und Umzug“; die Rechnung dazu in
   modelle.md § 9.
 
 Der Wortlaut bis 14.11. liegt in archiv/runde-r-2026-11-14/auslagerung.md
@@ -201,7 +201,7 @@ Zugriff:
   Dorthin übernehmen, Prüfsumme vergleichen, dann aus Drive entfernen. Auf dem PC nie löschen. Graue Scans (Papier nicht weiß) nicht aufhellen,
   sondern als Liste zum Nachscannen melden (Probe 09.12.: Aufhellen verlor Text). Zugriff je Sitzung mit
   device_request_folder_access; den Lehrer nicht nach dem Ort fragen.
-- Unbekanntes Wort vom Lehrer (Lehrer 09.12., „sanft“): zuerst in allen angehängten Repos samt Historie suchen Seit 29.12.2026 steht die Regel allgemein in global.md „Nachsehen statt erinnern“ (Erst suchen, dann fragen).
+- Unbekanntes Wort vom Lehrer (Lehrer 09.12., „sanft“): zuerst in allen angehängten Repos samt Historie suchen Seit 29.12.2026 steht die Regel allgemein in global.md „Nachsehen“ (Erst suchen, dann fragen).
   (`git grep` über alle Zweige, `git log --all --grep`), erst dann fragen.
 - Rechner aus: Drive-Zugang im Chat nur für Suche und Text
   (search_files, read_file_content). Dateien laufen dort als base64
