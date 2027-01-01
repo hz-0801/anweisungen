@@ -182,8 +182,8 @@ oder Commit.
 Bücher, Scans, Originalhefte (P10, Abitur, FHR, IQB) und alles, was
 der Lehrer immer zur Hand haben will, liegen in Google Drive, Ordner
 „Mathe“ – Drive enthält nur Mathe. Der Lehrer legt dort selbst ab.
-Ordner: `Bücher/` (Scans, aufbereitete PDFs), `Prüfungen/`
-(Originalhefte), `Eingang/` (Neues, das Claude verarbeiten soll).
+Ordner seit 01.01.2027: `Bücher/` (fertige Buch-PDFs), `Prüfungen/`
+(P10, FHR, Abitur, VERA-8), `Arbeitsblätter/` (Entwürfe, alte Kopie der Seite).
 Nicht dort: Microsoft 365/OneDrive (Lehrer will es nicht), Repo
 (Dateien über 100 MB, Verlagstexte, für den Lehrer unpraktisch).
 
@@ -196,8 +196,9 @@ Zugriff:
   bis 400 MB je Datei, ohne Token). Drive gleicht selbst ab.
 - Bücher aus Scans (Lehrer 09.12.): Es gilt aufgabenbank-privat `ORT.md`, Regel 08.12.2 („sanft“) und § 3
   „Buch aus Scans“; vor jedem Buchbau ganz lesen. Bei Widerspruch zu diesem Abschnitt gilt ORT.md. Neue Rohscans kommen
-  über Google Drive (`Meine Ablage`, auch `Meine Ablage\An Ort`) als iPhone-PDFs „Zuletzt am … geprüft.pdf“; ältere in
-  `C:\Users\holge\OneDrive\Desktop\Rohscans`. Rohscans nie löschen. Graue Scans (Papier nicht weiß) nicht aufhellen,
+  über Google Drive (`Meine Ablage`, auch `Meine Ablage\An Ort`) als iPhone-PDFs „Zuletzt am … geprüft.pdf“; Ablage nur auf dem PC:
+  `C:\Users\holge\mathe\Rohscans\<Buch>`, nicht in Google Drive oder OneDrive (Lehrer 01.01.2027: „Das soll nicht in die Cloud“).
+  Dorthin übernehmen, Prüfsumme vergleichen, dann aus Drive entfernen. Auf dem PC nie löschen. Graue Scans (Papier nicht weiß) nicht aufhellen,
   sondern als Liste zum Nachscannen melden (Probe 09.12.: Aufhellen verlor Text). Zugriff je Sitzung mit
   device_request_folder_access; den Lehrer nicht nach dem Ort fragen.
 - Unbekanntes Wort vom Lehrer (Lehrer 09.12., „sanft“): zuerst in allen angehängten Repos samt Historie suchen Seit 29.12.2026 steht die Regel allgemein in global.md „Nachsehen statt erinnern“ (Erst suchen, dann fragen).
