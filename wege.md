@@ -181,7 +181,8 @@ oder Commit.
 
 Bücher, Scans, Originalhefte (P10, Abitur, FHR, IQB) und alles, was
 der Lehrer immer zur Hand haben will, liegen in Google Drive, Ordner
-„Mathe“ – Drive enthält nur Mathe. Der Lehrer legt dort selbst ab.
+„Mathe“. Oben in Drive liegen Arbeitgeber, Claude,
+Finanzen, Mathe, Ort – Eingang, Persönliches und iPhone-Fotos. Der Lehrer legt dort selbst ab.
 Ordner seit 01.01.2027: `Bücher/` (fertige Buch-PDFs), `Prüfungen/`
 (P10, FHR, Abitur, VERA-8), `Arbeitsblätter/` (Entwürfe, alte Kopie der Seite).
 Nicht dort: Microsoft 365/OneDrive (Lehrer will es nicht), Repo
