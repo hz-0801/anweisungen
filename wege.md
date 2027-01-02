@@ -196,7 +196,7 @@ Zugriff:
   bis 400 MB je Datei, ohne Token). Drive gleicht selbst ab.
 - Bücher aus Scans (Lehrer 09.12.): Es gilt aufgabenbank-privat `ORT.md`, Regel 08.12.2 („sanft“) und § 3
   „Buch aus Scans“; vor jedem Buchbau ganz lesen. Bei Widerspruch zu diesem Abschnitt gilt ORT.md. Neue Rohscans kommen
-  über Google Drive (`Meine Ablage`, auch `Meine Ablage\An Ort`) als iPhone-PDFs „Zuletzt am … geprüft.pdf“; Ablage nur auf dem PC, nur Schulbücher:
+  über Google Drive (`Meine Ablage`, auch `Meine Ablage\Ort – Eingang`) als iPhone-PDFs „Zuletzt am … geprüft.pdf“; Ablage nur auf dem PC, nur Schulbücher:
   `C:\Users\holge\mathe\Rohscans\<Buch>`, nicht in Google Drive oder OneDrive (Lehrer 01.01.2027: „Das soll nicht in die Cloud“).
   Dorthin übernehmen, Prüfsumme vergleichen, dann aus Drive entfernen. Auf dem PC nie löschen. Graue Scans (Papier nicht weiß) nicht aufhellen,
   sondern als Liste zum Nachscannen melden (Probe 09.12.: Aufhellen verlor Text). Zugriff je Sitzung mit
