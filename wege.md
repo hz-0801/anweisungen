@@ -181,7 +181,7 @@ oder Commit.
 
 Bücher, Scans, Originalhefte (P10, Abitur, FHR, IQB) und alles, was
 der Lehrer immer zur Hand haben will, liegen in Google Drive, Ordner
-„Mathe“. Oben in Drive liegen Arbeitgeber, Claude,
+„Mathe“. Oben in Drive liegen Arbeitgeber, Projekte,
 Finanzen, Mathe, Ort – Eingang, Persönliches und iPhone-Fotos. Der Lehrer legt dort selbst ab.
 Ordner seit 01.01.2027: `Bücher/` (fertige Buch-PDFs), `Prüfungen/`
 (P10, FHR, Abitur, VERA-8), `Arbeitsblätter/` (Entwürfe, alte Kopie der Seite).
@@ -192,7 +192,7 @@ Zugriff:
 - Regelweg: Google Drive für Desktop im Modus „Spiegeln“ auf dem
   Rechner des Lehrers (eingerichtet 15.10.; Ordner
   `C:\Users\holge\Meine Ablage\Mathe`, in Drive „Meine Ablage/Mathe“,
-  nicht unter „Claude“ (Lehrer 15.10.)); Claude holt und schreibt Dateien über die
+  nicht unter „Projekte“ (Lehrer 15.10.)); Claude holt und schreibt Dateien über die
   Verbindung zum Rechner (device_stage_files / device_commit_files,
   bis 400 MB je Datei, ohne Token). Drive gleicht selbst ab.
 - Bücher aus Scans (Lehrer 09.12.): Es gilt aufgabenbank-privat `ORT.md`, Regel 08.12.2 („sanft“) und § 3
